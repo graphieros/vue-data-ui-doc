@@ -1,6 +1,7 @@
 // Presentation metadata; demo configurations remain owned by the documentation page.
 export function createVueUiCandlestickConfigFields({
     forceChartUpdate,
+    goToPage,
     setActiveTab,
     store,
     translations,
@@ -290,6 +291,175 @@ export function createVueUiCandlestickConfigFields({
                                                     attr: "style.layout.candle.gradient.underlayer",
                                                     type: "color",
                                                     defaultVal: "#FFFFFF",
+                                                },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    attr: "volume",
+                                    level: 3,
+                                    title: "style.layout.volume",
+                                    children: [
+                                        {
+                                            name: "show",
+                                            attr: "style.layout.volume.show",
+                                            type: "checkbox",
+                                            defaultVal: "false",
+                                        },
+                                        {
+                                            name: "heightRatio",
+                                            attr: "style.layout.volume.heightRatio",
+                                            type: "range",
+                                            defaultVal: "0.1",
+                                            min: 0.05,
+                                            max: 0.8,
+                                            step: 0.01,
+                                        },
+                                        {
+                                            name: "gap",
+                                            attr: "style.layout.volume.gap",
+                                            type: "number",
+                                            defaultVal: "12",
+                                            min: 0,
+                                            max: 100,
+                                        },
+                                        {
+                                            name: "widthRatio",
+                                            attr: "style.layout.volume.widthRatio",
+                                            type: "range",
+                                            defaultVal: "null",
+                                            min: 0.1,
+                                            max: 1,
+                                            step: 0.01,
+                                            comment:
+                                                "null: falls back to style.layout.candle.widthRatio",
+                                        },
+                                        {
+                                            name: "borderRadius",
+                                            attr: "style.layout.volume.borderRadius",
+                                            type: "number",
+                                            defaultVal: "1",
+                                            min: 0,
+                                            max: 48,
+                                        },
+                                        {
+                                            name: "useCandleColors",
+                                            attr: "style.layout.volume.useCandleColors",
+                                            type: "checkbox",
+                                            defaultVal: "true",
+                                        },
+                                        {
+                                            name: "color",
+                                            attr: "style.layout.volume.color",
+                                            type: "color",
+                                            defaultVal: "#A1A1A1",
+                                            comment:
+                                                "used when useCandleColors is false",
+                                        },
+                                        {
+                                            name: "opacity",
+                                            attr: "style.layout.volume.opacity",
+                                            type: "range",
+                                            defaultVal: "50",
+                                            min: 0,
+                                            max: 100,
+                                            step: 1,
+                                        },
+                                        {
+                                            attr: "dataLabels",
+                                            level: 4,
+                                            title: "style.layout.volume.dataLabels",
+                                            children: [
+                                                {
+                                                    name: "show",
+                                                    attr: "style.layout.volume.dataLabels.show",
+                                                    type: "checkbox",
+                                                    defaultVal: "true",
+                                                },
+                                                {
+                                                    name: "fontSize",
+                                                    attr: "style.layout.volume.dataLabels.fontSize",
+                                                    type: "number",
+                                                    defaultVal: "8",
+                                                    min: 6,
+                                                    max: 48,
+                                                },
+                                                {
+                                                    name: "color",
+                                                    attr: "style.layout.volume.dataLabels.color",
+                                                    type: "color",
+                                                    defaultVal: "#1A1A1A",
+                                                },
+                                                {
+                                                    name: "bold",
+                                                    attr: "style.layout.volume.dataLabels.bold",
+                                                    type: "checkbox",
+                                                    defaultVal: "false",
+                                                },
+                                                {
+                                                    name: "offsetX",
+                                                    attr: "style.layout.volume.dataLabels.offsetX",
+                                                    type: "number",
+                                                    defaultVal: "0",
+                                                    min: -100,
+                                                    max: 100,
+                                                },
+                                                {
+                                                    name: "roundingValue",
+                                                    attr: "style.layout.volume.dataLabels.roundingValue",
+                                                    type: "number",
+                                                    defaultVal: "0",
+                                                    min: 0,
+                                                    max: 6,
+                                                },
+                                                {
+                                                    name: "prefix",
+                                                    attr: "style.layout.volume.dataLabels.prefix",
+                                                    type: "text",
+                                                    defaultVal: "",
+                                                },
+                                                {
+                                                    name: "suffix",
+                                                    attr: "style.layout.volume.dataLabels.suffix",
+                                                    type: "text",
+                                                    defaultVal: "",
+                                                },
+                                                {
+                                                    component: "div",
+                                                    class: "flex flex-row gap-2 place-items-center",
+                                                    children: [
+                                                        {
+                                                            inactive: true,
+                                                            name: "formatter",
+                                                            defaultVal: "null",
+                                                            comment:
+                                                                translations
+                                                                    .formatterLink[
+                                                                    store.lang
+                                                                ],
+                                                        },
+                                                        {
+                                                            component: "div",
+                                                            class: "min-w-[200px]",
+                                                            children: [
+                                                                {
+                                                                    component:
+                                                                        "BaseTabLink",
+                                                                    action: () =>
+                                                                        goToPage(
+                                                                            "/customization#formatter",
+                                                                        ),
+                                                                    icon: "cursor",
+                                                                    children: [
+                                                                        {
+                                                                            text: " Go to page ",
+                                                                        },
+                                                                    ],
+                                                                },
+                                                            ],
+                                                        },
+                                                    ],
                                                 },
                                             ],
                                         },

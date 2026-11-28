@@ -1,5 +1,6 @@
 <script setup>
 import { copySelection } from "../../clipboard.js";
+import { generateRandomCandlestickData } from "../../generateRandomCandlestickData.js";
 
 import { useDocConfigState } from "../../useDocConfigState";
 import VueUiCandlestickConfigFields from "./configuration/VueUiCandlestickConfigFields.vue";
@@ -53,39 +54,6 @@ watch(
 const isDarkMode = computed(() => {
     return store.isDarkMode;
 });
-
-function generateRandomCandlestickData({
-    count = 12,
-    startDate = Date.UTC(2026, 0, 1), // starting date
-    interval = 30 * 24 * 60 * 60 * 1000, // 1 month in ms
-    startPrice = 100,
-    volatility = 0.2, // 20% volatility
-} = {}) {
-    const data = [];
-    let lastClose = startPrice;
-
-    for (let i = 0; i < count; i++) {
-        const timestamp = startDate + i * interval;
-        const changePercent = (Math.random() - 0.5) * volatility;
-        const open = lastClose;
-        const close = open * (1 + changePercent);
-        const high = Math.max(open, close) * (1 + Math.random() * volatility);
-        const low = Math.min(open, close) * (1 - Math.random() * volatility);
-        const volume = Math.round(1000 + Math.random() * 9000);
-
-        data.push([
-            timestamp,
-            Math.round(open),
-            Math.round(high),
-            Math.round(low),
-            Math.round(close),
-            volume,
-        ]);
-
-        lastClose = close;
-    }
-    return data;
-}
 
 const dataset = ref(generateRandomCandlestickData({ count: 100 }));
 
@@ -206,6 +174,27 @@ const config = computed({
                         colors: { bearish: "#d62728", bullish: "#2ca02c" },
                         gradient: { show: true, underlayer: "#FFFFFF" },
                         widthRatio: 0.5,
+                    },
+                    volume: {
+                        show: true,
+                        heightRatio: 0.1,
+                        gap: 12,
+                        widthRatio: null,
+                        borderRadius: 1,
+                        useCandleColors: true,
+                        color: "#A1A1A1",
+                        opacity: 50,
+                        dataLabels: {
+                            show: true,
+                            fontSize: 8,
+                            color: isDarkMode.value ? "#CCCCCC" : "#1A1A1A",
+                            bold: false,
+                            offsetX: 0,
+                            roundingValue: 0,
+                            prefix: "",
+                            suffix: "",
+                            formatter: null,
+                        },
                     },
                 },
                 zoom: {
@@ -636,6 +625,7 @@ const customFormatCode =
                         :config="config"
                         :context="{
                             forceChartUpdate,
+                            goToPage,
                             setActiveTab,
                             store,
                             translations,
