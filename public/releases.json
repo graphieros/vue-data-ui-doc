@@ -1,5 +1,27 @@
 [
     {
+        "version": "v 3.29.9",
+        "date": "2026-12-08",
+        "updates": [
+            {
+                "component": "Tooltip",
+                "description": "Flip tooltip above the pointer when it overflows the viewport bottom",
+                "link": ""
+            }
+        ]
+    },
+    {
+        "version": "v 3.29.8",
+        "date": "2026-11-28",
+        "updates": [
+            {
+                "component": "VueUiCandlestick",
+                "description": "Add optional volume pane",
+                "link": "/docs#vue-ui-candlestick"
+            }
+        ]
+    },
+    {
         "version": "v 3.29.6",
         "date": "2026-11-24",
         "updates": [

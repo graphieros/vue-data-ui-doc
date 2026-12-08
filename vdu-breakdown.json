@@ -1,25 +1,25 @@
 {
   "folder": "node_modules/vue-data-ui",
-  "totalBytes": 3851779,
+  "totalBytes": 3875027,
   "totalSize": "3.7 MB",
   "fileCount": 368,
   "byExtension": [
     {
       "extension": ".js",
       "files": 283,
-      "bytes": 3043951,
+      "bytes": 3044595,
       "size": "2.9 MB"
     },
     {
       "extension": ".d.ts",
       "files": 79,
-      "bytes": 451149,
-      "size": "441 KB"
+      "bytes": 473754,
+      "size": "463 KB"
     },
     {
       "extension": ".css",
       "files": 1,
-      "bytes": 275519,
+      "bytes": 275518,
       "size": "269 KB"
     },
     {
@@ -57,14 +57,14 @@
     {
       "path": "dist/types/vue-data-ui.d.ts",
       "filename": "vue-data-ui",
-      "bytes": 382519,
-      "size": "374 KB",
+      "bytes": 404230,
+      "size": "395 KB",
       "extension": ".d.ts"
     },
     {
       "path": "dist/style.css",
       "filename": "style",
-      "bytes": 275519,
+      "bytes": 275518,
       "size": "269 KB",
       "extension": ".css"
     },
@@ -99,15 +99,15 @@
     {
       "path": "dist/vue-ui-stackline.js",
       "filename": "vue-ui-stackline",
-      "bytes": 70551,
+      "bytes": 70553,
       "size": "69 KB",
       "extension": ".js"
     },
     {
       "path": "dist/vue-ui-annotator.js",
       "filename": "vue-ui-annotator",
-      "bytes": 69791,
-      "size": "68 KB",
+      "bytes": 70296,
+      "size": "69 KB",
       "extension": ".js"
     },
     {
@@ -127,14 +127,14 @@
     {
       "path": "dist/vue-ui-quick-chart.js",
       "filename": "vue-ui-quick-chart",
-      "bytes": 57480,
+      "bytes": 57475,
       "size": "56 KB",
       "extension": ".js"
     },
     {
       "path": "dist/vue-ui-xy-canvas.js",
       "filename": "vue-ui-xy-canvas",
-      "bytes": 56872,
+      "bytes": 56871,
       "size": "56 KB",
       "extension": ".js"
     },
@@ -148,7 +148,7 @@
     {
       "path": "dist/vue-ui-donut.js",
       "filename": "vue-ui-donut",
-      "bytes": 54448,
+      "bytes": 54447,
       "size": "53 KB",
       "extension": ".js"
     },
@@ -160,6 +160,13 @@
       "extension": ".js"
     },
     {
+      "path": "dist/lib.js",
+      "filename": "lib",
+      "bytes": 53907,
+      "size": "53 KB",
+      "extension": ".js"
+    },
+    {
       "path": "dist/vue-ui-candlestick.js",
       "filename": "vue-ui-candlestick",
       "bytes": 53862,
@@ -167,30 +174,23 @@
       "extension": ".js"
     },
     {
-      "path": "dist/lib.js",
-      "filename": "lib",
-      "bytes": 53820,
-      "size": "53 KB",
-      "extension": ".js"
-    },
-    {
       "path": "dist/BaseIcon.js",
       "filename": "BaseIcon",
-      "bytes": 53584,
+      "bytes": 53625,
       "size": "52 KB",
       "extension": ".js"
     },
     {
       "path": "dist/vue-ui-scatter.js",
       "filename": "vue-ui-scatter",
-      "bytes": 52765,
+      "bytes": 52764,
       "size": "52 KB",
       "extension": ".js"
     },
     {
       "path": "dist/vue-ui-table.js",
       "filename": "vue-ui-table",
-      "bytes": 52523,
+      "bytes": 52521,
       "size": "51 KB",
       "extension": ".js"
     },
@@ -204,7 +204,7 @@
     {
       "path": "dist/vue-ui-sparkline.js",
       "filename": "vue-ui-sparkline",
-      "bytes": 48807,
+      "bytes": 48808,
       "size": "48 KB",
       "extension": ".js"
     },
@@ -232,7 +232,7 @@
     {
       "path": "dist/vue-ui-hill.js",
       "filename": "vue-ui-hill",
-      "bytes": 41243,
+      "bytes": 41244,
       "size": "40 KB",
       "extension": ".js"
     },
@@ -281,7 +281,7 @@
     {
       "path": "dist/vue-ui-heatmap.js",
       "filename": "vue-ui-heatmap",
-      "bytes": 36428,
+      "bytes": 36432,
       "size": "36 KB",
       "extension": ".js"
     },
@@ -309,7 +309,7 @@
     {
       "path": "dist/vue-ui-circle-pack.js",
       "filename": "vue-ui-circle-pack",
-      "bytes": 35107,
+      "bytes": 35106,
       "size": "34 KB",
       "extension": ".js"
     },
@@ -323,7 +323,7 @@
     {
       "path": "dist/vue-ui-geo.js",
       "filename": "vue-ui-geo",
-      "bytes": 33842,
+      "bytes": 33841,
       "size": "33 KB",
       "extension": ".js"
     },
@@ -379,7 +379,7 @@
     {
       "path": "dist/vue-ui-word-cloud.js",
       "filename": "vue-ui-word-cloud",
-      "bytes": 28295,
+      "bytes": 28299,
       "size": "28 KB",
       "extension": ".js"
     },
@@ -393,7 +393,7 @@
     {
       "path": "dist/vue-ui-flow.js",
       "filename": "vue-ui-flow",
-      "bytes": 27481,
+      "bytes": 27482,
       "size": "27 KB",
       "extension": ".js"
     },
@@ -428,7 +428,7 @@
     {
       "path": "dist/vue-ui-donut.js",
       "filename": "vue-ui-donut",
-      "bytes": 23500,
+      "bytes": 23505,
       "size": "23 KB",
       "extension": ".js"
     },
@@ -463,7 +463,7 @@
     {
       "path": "dist/types/utils.d.ts",
       "filename": "utils",
-      "bytes": 19329,
+      "bytes": 19526,
       "size": "19 KB",
       "extension": ".d.ts"
     },
@@ -694,7 +694,7 @@
     {
       "path": "dist/vue-ui-gizmo.js",
       "filename": "vue-ui-gizmo",
-      "bytes": 5364,
+      "bytes": 5369,
       "size": "5.2 KB",
       "extension": ".js"
     },
@@ -734,6 +734,13 @@
       "extension": ".js"
     },
     {
+      "path": "dist/types/composables.d.ts",
+      "filename": "composables",
+      "bytes": 4168,
+      "size": "4.1 KB",
+      "extension": ".d.ts"
+    },
+    {
       "path": "dist/vue_ui_xy.js",
       "filename": "vue_ui_xy",
       "bytes": 4107,
@@ -746,13 +753,6 @@
       "bytes": 4104,
       "size": "4.0 KB",
       "extension": ".json"
-    },
-    {
-      "path": "dist/types/composables.d.ts",
-      "filename": "composables",
-      "bytes": 4097,
-      "size": "4.0 KB",
-      "extension": ".d.ts"
     },
     {
       "path": "dist/vue_ui_ridgeline.js",
@@ -783,18 +783,18 @@
       "extension": ".js"
     },
     {
+      "path": "dist/types/ssr.d.ts",
+      "filename": "ssr",
+      "bytes": 3791,
+      "size": "3.7 KB",
+      "extension": ".d.ts"
+    },
+    {
       "path": "dist/BaseZoomControls.js",
       "filename": "BaseZoomControls",
       "bytes": 3790,
       "size": "3.7 KB",
       "extension": ".js"
-    },
-    {
-      "path": "dist/types/ssr.d.ts",
-      "filename": "ssr",
-      "bytes": 3684,
-      "size": "3.6 KB",
-      "extension": ".d.ts"
     },
     {
       "path": "dist/DataTable.js",
@@ -1254,7 +1254,14 @@
     {
       "path": "dist/types/vue-ui-xy.d.ts",
       "filename": "vue-ui-xy",
-      "bytes": 1279,
+      "bytes": 1286,
+      "size": "1.3 KB",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-parallel-coordinate-plot.d.ts",
+      "filename": "vue-ui-parallel-coordinate-plot",
+      "bytes": 1232,
       "size": "1.2 KB",
       "extension": ".d.ts"
     },
@@ -1264,13 +1271,6 @@
       "bytes": 1230,
       "size": "1.2 KB",
       "extension": ".js"
-    },
-    {
-      "path": "dist/types/vue-ui-parallel-coordinate-plot.d.ts",
-      "filename": "vue-ui-parallel-coordinate-plot",
-      "bytes": 1228,
-      "size": "1.2 KB",
-      "extension": ".d.ts"
     },
     {
       "path": "dist/vue_ui_thermometer.js",
@@ -1352,7 +1352,7 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 1044,
+      "bytes": 1051,
       "size": "1.0 KB",
       "extension": ".d.ts"
     },
@@ -1380,43 +1380,50 @@
     {
       "path": "dist/types/vue-ui-horizontal-bar.d.ts",
       "filename": "vue-ui-horizontal-bar",
-      "bytes": 971,
-      "size": "971 B",
+      "bytes": 978,
+      "size": "978 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-history-plot.d.ts",
       "filename": "vue-ui-history-plot",
-      "bytes": 955,
-      "size": "955 B",
+      "bytes": 962,
+      "size": "962 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 953,
-      "size": "953 B",
+      "bytes": 960,
+      "size": "960 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-circle-pack.d.ts",
       "filename": "vue-ui-circle-pack",
-      "bytes": 947,
-      "size": "947 B",
+      "bytes": 954,
+      "size": "954 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-dag.d.ts",
       "filename": "vue-ui-dag",
-      "bytes": 945,
-      "size": "945 B",
+      "bytes": 952,
+      "size": "952 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-quick-chart.d.ts",
       "filename": "vue-ui-quick-chart",
-      "bytes": 908,
-      "size": "908 B",
+      "bytes": 915,
+      "size": "915 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-nested-donuts.d.ts",
+      "filename": "vue-ui-nested-donuts",
+      "bytes": 900,
+      "size": "900 B",
       "extension": ".d.ts"
     },
     {
@@ -1427,24 +1434,17 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-nested-donuts.d.ts",
-      "filename": "vue-ui-nested-donuts",
-      "bytes": 893,
-      "size": "893 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/types/vue-ui-donut.d.ts",
       "filename": "vue-ui-donut",
-      "bytes": 888,
-      "size": "888 B",
+      "bytes": 892,
+      "size": "892 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 871,
-      "size": "871 B",
+      "bytes": 878,
+      "size": "878 B",
       "extension": ".d.ts"
     },
     {
@@ -1457,29 +1457,43 @@
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 858,
-      "size": "858 B",
+      "bytes": 865,
+      "size": "865 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 852,
-      "size": "852 B",
+      "bytes": 859,
+      "size": "859 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 846,
-      "size": "846 B",
+      "bytes": 853,
+      "size": "853 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 826,
-      "size": "826 B",
+      "bytes": 833,
+      "size": "833 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui.d.ts",
+      "filename": "vue-ui",
+      "bytes": 824,
+      "size": "824 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-age-pyramid.d.ts",
+      "filename": "vue-ui-age-pyramid",
+      "bytes": 821,
+      "size": "821 B",
       "extension": ".d.ts"
     },
     {
@@ -1490,13 +1504,6 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui.d.ts",
-      "filename": "vue-ui",
-      "bytes": 817,
-      "size": "817 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/vue_ui_table_heatmap.js",
       "filename": "vue_ui_table_heatmap",
       "bytes": 817,
@@ -1504,10 +1511,10 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-age-pyramid.d.ts",
-      "filename": "vue-ui-age-pyramid",
-      "bytes": 814,
-      "size": "814 B",
+      "path": "dist/types/vue-ui.d.ts",
+      "filename": "vue-ui",
+      "bytes": 813,
+      "size": "813 B",
       "extension": ".d.ts"
     },
     {
@@ -1518,24 +1525,17 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui.d.ts",
-      "filename": "vue-ui",
-      "bytes": 806,
-      "size": "806 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/types/vue-ui-candlestick.d.ts",
       "filename": "vue-ui-candlestick",
-      "bytes": 803,
-      "size": "803 B",
+      "bytes": 810,
+      "size": "810 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 798,
-      "size": "798 B",
+      "bytes": 805,
+      "size": "805 B",
       "extension": ".d.ts"
     },
     {
@@ -1548,50 +1548,50 @@
     {
       "path": "dist/types/vue-ui-relation-circle.d.ts",
       "filename": "vue-ui-relation-circle",
-      "bytes": 765,
-      "size": "765 B",
+      "bytes": 769,
+      "size": "769 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-flow.d.ts",
       "filename": "vue-ui-flow",
-      "bytes": 756,
-      "size": "756 B",
+      "bytes": 763,
+      "size": "763 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 728,
-      "size": "728 B",
+      "bytes": 735,
+      "size": "735 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 728,
-      "size": "728 B",
+      "bytes": 735,
+      "size": "735 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 724,
-      "size": "724 B",
+      "bytes": 731,
+      "size": "731 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 704,
-      "size": "704 B",
+      "bytes": 711,
+      "size": "711 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 694,
-      "size": "694 B",
+      "bytes": 701,
+      "size": "701 B",
       "extension": ".d.ts"
     },
     {
@@ -1604,34 +1604,41 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 679,
-      "size": "679 B",
+      "bytes": 686,
+      "size": "686 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 667,
-      "size": "667 B",
+      "bytes": 674,
+      "size": "674 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 658,
-      "size": "658 B",
+      "bytes": 665,
+      "size": "665 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-bump.d.ts",
       "filename": "vue-ui-bump",
-      "bytes": 652,
-      "size": "652 B",
+      "bytes": 659,
+      "size": "659 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
+      "bytes": 635,
+      "size": "635 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
       "bytes": 628,
       "size": "628 B",
       "extension": ".d.ts"
@@ -1639,20 +1646,20 @@
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 621,
-      "size": "621 B",
-      "extension": ".d.ts"
-    },
-    {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
-      "bytes": 613,
-      "size": "613 B",
+      "bytes": 620,
+      "size": "620 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-geo.d.ts",
       "filename": "vue-ui-geo",
+      "bytes": 614,
+      "size": "614 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
       "bytes": 607,
       "size": "607 B",
       "extension": ".d.ts"
@@ -1667,15 +1674,8 @@
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 600,
-      "size": "600 B",
-      "extension": ".d.ts"
-    },
-    {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
-      "bytes": 599,
-      "size": "599 B",
+      "bytes": 606,
+      "size": "606 B",
       "extension": ".d.ts"
     },
     {
@@ -1688,29 +1688,36 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 583,
-      "size": "583 B",
+      "bytes": 590,
+      "size": "590 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-hill.d.ts",
       "filename": "vue-ui-hill",
-      "bytes": 575,
-      "size": "575 B",
+      "bytes": 582,
+      "size": "582 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 563,
-      "size": "563 B",
+      "bytes": 570,
+      "size": "570 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 550,
-      "size": "550 B",
+      "bytes": 557,
+      "size": "557 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
+      "bytes": 539,
+      "size": "539 B",
       "extension": ".d.ts"
     },
     {
@@ -1718,13 +1725,6 @@
       "filename": "vue",
       "bytes": 532,
       "size": "532 B",
-      "extension": ".d.ts"
-    },
-    {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
-      "bytes": 525,
-      "size": "525 B",
       "extension": ".d.ts"
     },
     {
@@ -1737,15 +1737,22 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 481,
-      "size": "481 B",
+      "bytes": 488,
+      "size": "488 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui-table-heatmap.d.ts",
       "filename": "vue-ui-table-heatmap",
-      "bytes": 469,
-      "size": "469 B",
+      "bytes": 476,
+      "size": "476 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-sparkstackbar.d.ts",
+      "filename": "vue-ui-sparkstackbar",
+      "bytes": 454,
+      "size": "454 B",
       "extension": ".d.ts"
     },
     {
@@ -1756,17 +1763,10 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-sparkstackbar.d.ts",
-      "filename": "vue-ui-sparkstackbar",
-      "bytes": 447,
-      "size": "447 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/types/vue-ui-thermometer.d.ts",
       "filename": "vue-ui-thermometer",
-      "bytes": 419,
-      "size": "419 B",
+      "bytes": 426,
+      "size": "426 B",
       "extension": ".d.ts"
     },
     {
@@ -1779,8 +1779,8 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 401,
-      "size": "401 B",
+      "bytes": 408,
+      "size": "408 B",
       "extension": ".d.ts"
     },
     {
@@ -1800,8 +1800,15 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 379,
-      "size": "379 B",
+      "bytes": 386,
+      "size": "386 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-carousel-table.d.ts",
+      "filename": "vue-ui-carousel-table",
+      "bytes": 382,
+      "size": "382 B",
       "extension": ".d.ts"
     },
     {
@@ -1810,13 +1817,6 @@
       "bytes": 378,
       "size": "378 B",
       "extension": ".js"
-    },
-    {
-      "path": "dist/types/vue-ui-carousel-table.d.ts",
-      "filename": "vue-ui-carousel-table",
-      "bytes": 375,
-      "size": "375 B",
-      "extension": ".d.ts"
     },
     {
       "path": "dist/PackageVersion.js",
@@ -1828,8 +1828,8 @@
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 365,
-      "size": "365 B",
+      "bytes": 372,
+      "size": "372 B",
       "extension": ".d.ts"
     },
     {
@@ -1849,8 +1849,15 @@
     {
       "path": "dist/types/vue-ui-sparkhistogram.d.ts",
       "filename": "vue-ui-sparkhistogram",
-      "bytes": 332,
-      "size": "332 B",
+      "bytes": 336,
+      "size": "336 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-table.d.ts",
+      "filename": "vue-ui-table",
+      "bytes": 320,
+      "size": "320 B",
       "extension": ".d.ts"
     },
     {
@@ -1861,17 +1868,10 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-table.d.ts",
-      "filename": "vue-ui-table",
-      "bytes": 316,
-      "size": "316 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 304,
-      "size": "304 B",
+      "bytes": 311,
+      "size": "311 B",
       "extension": ".d.ts"
     },
     {
@@ -1884,8 +1884,8 @@
     {
       "path": "dist/types/vue-ui-vertical-bar.d.ts",
       "filename": "vue-ui-vertical-bar",
-      "bytes": 287,
-      "size": "287 B",
+      "bytes": 294,
+      "size": "294 B",
       "extension": ".d.ts"
     },
     {
@@ -1905,22 +1905,22 @@
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 273,
-      "size": "273 B",
+      "bytes": 280,
+      "size": "280 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 259,
-      "size": "259 B",
+      "bytes": 266,
+      "size": "266 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 258,
-      "size": "258 B",
+      "bytes": 265,
+      "size": "265 B",
       "extension": ".d.ts"
     },
     {
@@ -1933,8 +1933,8 @@
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 227,
-      "size": "227 B",
+      "bytes": 234,
+      "size": "234 B",
       "extension": ".d.ts"
     },
     {
@@ -1947,15 +1947,22 @@
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
-      "bytes": 174,
-      "size": "174 B",
+      "bytes": 181,
+      "size": "181 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue.d.ts",
       "filename": "vue",
-      "bytes": 172,
-      "size": "172 B",
+      "bytes": 179,
+      "size": "179 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-mini-loader.d.ts",
+      "filename": "vue-ui-mini-loader",
+      "bytes": 162,
+      "size": "162 B",
       "extension": ".d.ts"
     },
     {
@@ -1973,17 +1980,24 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-mini-loader.d.ts",
-      "filename": "vue-ui-mini-loader",
-      "bytes": 155,
-      "size": "155 B",
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
+      "bytes": 156,
+      "size": "156 B",
       "extension": ".d.ts"
     },
     {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
-      "bytes": 149,
-      "size": "149 B",
+      "path": "dist/types/vue-ui-spark-trend.d.ts",
+      "filename": "vue-ui-spark-trend",
+      "bytes": 156,
+      "size": "156 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui-kpi.d.ts",
+      "filename": "vue-ui-kpi",
+      "bytes": 155,
+      "size": "155 B",
       "extension": ".d.ts"
     },
     {
@@ -1994,13 +2008,6 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-kpi.d.ts",
-      "filename": "vue-ui-kpi",
-      "bytes": 148,
-      "size": "148 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/ssr.js",
       "filename": "ssr",
       "bytes": 147,
@@ -2008,52 +2015,52 @@
       "extension": ".js"
     },
     {
-      "path": "dist/types/vue-ui-spark-trend.d.ts",
-      "filename": "vue-ui-spark-trend",
-      "bytes": 146,
-      "size": "146 B",
-      "extension": ".d.ts"
-    },
-    {
       "path": "dist/types/arrow.d.ts",
       "filename": "arrow",
-      "bytes": 127,
-      "size": "127 B",
+      "bytes": 137,
+      "size": "137 B",
       "extension": ".d.ts"
     },
     {
       "path": "dist/types/vue-ui.d.ts",
       "filename": "vue-ui",
+      "bytes": 131,
+      "size": "131 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue-ui.d.ts",
+      "filename": "vue-ui",
+      "bytes": 128,
+      "size": "128 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
+      "bytes": 123,
+      "size": "123 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
       "bytes": 122,
       "size": "122 B",
       "extension": ".d.ts"
     },
     {
-      "path": "dist/types/vue-ui.d.ts",
-      "filename": "vue-ui",
-      "bytes": 119,
-      "size": "119 B",
+      "path": "dist/types/vue.d.ts",
+      "filename": "vue",
+      "bytes": 122,
+      "size": "122 B",
       "extension": ".d.ts"
     },
     {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
+      "path": "dist/types/vue-ui-icon.d.ts",
+      "filename": "vue-ui-icon",
       "bytes": 114,
       "size": "114 B",
-      "extension": ".d.ts"
-    },
-    {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
-      "bytes": 113,
-      "size": "113 B",
-      "extension": ".d.ts"
-    },
-    {
-      "path": "dist/types/vue.d.ts",
-      "filename": "vue",
-      "bytes": 113,
-      "size": "113 B",
       "extension": ".d.ts"
     },
     {
@@ -2062,13 +2069,6 @@
       "bytes": 106,
       "size": "106 B",
       "extension": ".js"
-    },
-    {
-      "path": "dist/types/vue-ui-icon.d.ts",
-      "filename": "vue-ui-icon",
-      "bytes": 105,
-      "size": "105 B",
-      "extension": ".d.ts"
     },
     {
       "path": "dist/components/vue-ui-donut.js",
@@ -2295,144 +2295,144 @@
       "extension": ".js"
     },
     {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue-ui.js",
-      "filename": "vue-ui",
-      "bytes": 76,
-      "size": "76 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 74,
-      "size": "74 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 74,
-      "size": "74 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 74,
-      "size": "74 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 74,
-      "size": "74 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/components/vue.js",
-      "filename": "vue",
-      "bytes": 72,
-      "size": "72 B",
-      "extension": ".js"
-    },
-    {
       "path": "dist/types/vue-ui-pattern-seed.d.ts",
       "filename": "vue-ui-pattern-seed",
+      "bytes": 77,
+      "size": "77 B",
+      "extension": ".d.ts"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue-ui.js",
+      "filename": "vue-ui",
+      "bytes": 76,
+      "size": "76 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 74,
+      "size": "74 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 74,
+      "size": "74 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 74,
+      "size": "74 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 74,
+      "size": "74 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
       "bytes": 72,
       "size": "72 B",
-      "extension": ".d.ts"
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/components/vue.js",
+      "filename": "vue",
+      "bytes": 72,
+      "size": "72 B",
+      "extension": ".js"
     },
     {
       "path": "dist/components/vue.js",

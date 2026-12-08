@@ -188,8 +188,8 @@ importers:
         specifier: ^3.5.46
         version: 3.5.46(typescript@5.9.3)
       vue-data-ui:
-        specifier: 3.29.7
-        version: 3.29.7(jspdf@4.2.1)(vue@3.5.46(typescript@5.9.3))
+        specifier: 3.29.9
+        version: 3.29.9(jspdf@4.2.1)(vue@3.5.46(typescript@5.9.3))
       vue-hi-code:
         specifier: ^1.5.4
         version: 1.5.4(typescript@5.9.3)
@@ -1175,8 +1175,8 @@ packages:
       yaml:
         optional: true
 
-  vue-data-ui@3.29.7:
-    resolution: {integrity: sha512-o+HA1c3Zg15KOz/EhJ0Wd3kxFsJwSxrBTBuB3eFXneLsioE9fv0q7L+DnAUtgCkhzDUa+tokgRr5UeuEcaf8Xw==}
+  vue-data-ui@3.29.9:
+    resolution: {integrity: sha512-p1gu0dVlyDAsOVDudvf4gYmlYEyzRKHocVKDkGpl/6T1/uaAUqVJJWutQ23vMNLcc+xrkuOo2R3yzM0P2cyFnQ==}
     peerDependencies:
       jspdf: '>=3.0.1'
       vue: '>=3.3.0'
@@ -2018,7 +2018,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 1.21.7
 
-  vue-data-ui@3.29.7(jspdf@4.2.1)(vue@3.5.46(typescript@5.9.3)):
+  vue-data-ui@3.29.9(jspdf@4.2.1)(vue@3.5.46(typescript@5.9.3)):
     dependencies:
       vue: 3.5.46(typescript@5.9.3)
     optionalDependencies:
