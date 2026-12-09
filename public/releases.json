@@ -1,5 +1,16 @@
 [
     {
+        "version": "v 3.29.10",
+        "date": "2026-12-09",
+        "updates": [
+            {
+                "component": "Tooltip",
+                "description": "Keep tooltip in viewport when a negative offsetY is set",
+                "link": ""
+            }
+        ]
+    },
+    {
         "version": "v 3.29.9",
         "date": "2026-12-08",
         "updates": [
