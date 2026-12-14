@@ -15,6 +15,18 @@ const router = useRouter();
 const translations = computed(() => store.translations);
 
 const isDarkMode = computed(() => store.isDarkMode);
+
+// Shuffled once per page load (Fisher-Yates)
+function shuffle(list) {
+    const arr = [...list];
+    for (let i = arr.length - 1; i > 0; i -= 1) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+}
+
+const ads = shuffle([AgentScanAd, NpmxAd, CockpitAd, FncsyAd]);
 const { isMobile } = useMobile();
 
 const currentRoute = computed(() => {
@@ -208,9 +220,6 @@ s
             </div>
         </div>
 
-        <AgentScanAd />
-        <NpmxAd />
-        <CockpitAd />
-        <!-- <FncsyAd /> -->
+        <component v-for="(ad, i) in ads" :key="i" :is="ad" />
     </div>
 </template>
