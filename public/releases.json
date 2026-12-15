@@ -1,5 +1,16 @@
 [
     {
+        "version": "v 3.29.11",
+        "date": "2026-12-15",
+        "updates": [
+            {
+                "component": "VueUiXyCanvas",
+                "description": "Keep hover state out of cached canvas",
+                "link": "/docs#vue-ui-xy-canvas"
+            }
+        ]
+    },
+    {
         "version": "v 3.29.10",
         "date": "2026-12-09",
         "updates": [
