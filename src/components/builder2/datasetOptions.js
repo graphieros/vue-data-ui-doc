@@ -17,6 +17,8 @@ export function datasetOptions(component, dataset) {
                 "*.useTag": ["none", "start", "end"],
                 "*.showSerieName": ["none", "start", "end"],
             };
+        case "vue_ui_xy_canvas":
+            return { "*.type": ["line", "plot", "bar"] };
         case "vue_ui_quadrant":
         case "vue_ui_parallel_coordinate_plot":
         case "vue_ui_stackline":

@@ -525,6 +525,7 @@ const customFormatCode =
 
         <BaseDocHeaderActions
             targetLink="vue-ui-xy-canvas"
+            targetMaker="VueUiXyCanvas"
             :configSource="mainConfig.vue_ui_xy_canvas"
         />
 

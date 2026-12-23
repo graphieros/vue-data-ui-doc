@@ -7,6 +7,13 @@ export const catalog = [
         thumb: "thumb_xy_light.png",
     },
     {
+        key: "vue_ui_xy_canvas",
+        name: "VueUiXyCanvas",
+        descriptionKey: "xyCanvas",
+        icon: "chartLine",
+        thumb: "thumb_xy_canvas_light.png",
+    },
+    {
         key: "vue_ui_donut",
         name: "VueUiDonut",
         descriptionKey: "donut",

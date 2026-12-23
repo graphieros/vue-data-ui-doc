@@ -15,6 +15,7 @@ import { createVueUiCarouselTableDefaults } from "./chunks/defaultDataCarouselTa
 import { createVueUiParallelCoordinatePlotDefaults } from "./chunks/defaultDataParallelCoordinatePlot.js";
 import { createVueUiFlowDefaults } from "./chunks/defaultDataFlow.js";
 import { createVueUiXyDefaults } from "./chunks/defaultDataXy.js";
+import { createVueUiXyCanvasDefaults } from "./chunks/defaultDataXyCanvas.js";
 import { createVueUiDonutDefaults } from "./chunks/defaultDataDonut.js";
 import { createVueUiWaffleDefaults } from "./chunks/defaultDataWaffle.js";
 import { createVueUiRadarDefaults } from "./chunks/defaultDataRadar.js";
@@ -72,6 +73,7 @@ export const useDefaultDataStore = defineStore("defaultData", {
                 createVueUiParallelCoordinatePlotDefaults(),
             vue_ui_flow: createVueUiFlowDefaults(),
             vue_ui_xy: createVueUiXyDefaults(),
+            vue_ui_xy_canvas: createVueUiXyCanvasDefaults(),
             vue_ui_donut: createVueUiDonutDefaults(),
             vue_ui_waffle: createVueUiWaffleDefaults(),
             vue_ui_radar: createVueUiRadarDefaults(),

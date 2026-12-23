@@ -1,8 +1,8 @@
 {
     "package": "vue-data-ui",
-    "generatedAt": "2026-11-28T14:53:40.123Z",
-    "versionCount": 1300,
-    "successfulCount": 1300,
+    "generatedAt": "2026-12-23T07:01:23.622Z",
+    "versionCount": 1304,
+    "successfulCount": 1304,
     "failedCount": 0,
     "versions": [
         {
@@ -16901,6 +16901,58 @@
             "registryUnpackedBytes": 3875027,
             "shasum": "12a5cbe219c9d388f95dc32f70f6a17c44532c5e",
             "integrity": "sha512-i/cSRqtHTn7b+F+gPzZeqb7W0p/3grrU/gTnu9IBysRG6Q8JSoRtSkoJWkNGb0Z+EY9mAqnaEnti3oMozr3jJQ==",
+            "license": "MIT"
+        },
+        {
+            "version": "3.29.9",
+            "totalBytes": 3872768,
+            "totalSize": "3.7 MB",
+            "fileCount": 368,
+            "tarballBytes": 1031814,
+            "tarballSize": "1008 KB",
+            "publishedAt": "2026-12-08T13:53:03.907Z",
+            "registryUnpackedBytes": 3872768,
+            "shasum": "c95c7324fc945da6d4744096b759a4c15a64b2e7",
+            "integrity": "sha512-p1gu0dVlyDAsOVDudvf4gYmlYEyzRKHocVKDkGpl/6T1/uaAUqVJJWutQ23vMNLcc+xrkuOo2R3yzM0P2cyFnQ==",
+            "license": "MIT"
+        },
+        {
+            "version": "3.29.10",
+            "totalBytes": 3872910,
+            "totalSize": "3.7 MB",
+            "fileCount": 368,
+            "tarballBytes": 1031693,
+            "tarballSize": "1008 KB",
+            "publishedAt": "2026-12-09T15:30:24.562Z",
+            "registryUnpackedBytes": 3872910,
+            "shasum": "de8294fd76ee35408d9e2bd3ae789cbb5a905127",
+            "integrity": "sha512-UrRkVJnLa+FREi4uOt0SxAkLyh8fKFV7pbQfp1gswvtpzF3eX1Xm6kteIBA5RweyKKJKxCr4WPYsNgR+asrKgA==",
+            "license": "MIT"
+        },
+        {
+            "version": "3.29.11",
+            "totalBytes": 3872809,
+            "totalSize": "3.7 MB",
+            "fileCount": 368,
+            "tarballBytes": 1031844,
+            "tarballSize": "1008 KB",
+            "publishedAt": "2026-12-15T06:11:42.325Z",
+            "registryUnpackedBytes": 3872809,
+            "shasum": "47ec1b425998c8ecbadb7bf26db2e0c73d217af4",
+            "integrity": "sha512-N02CtuVWTEUttCo+g3CubBFwRQcJahIylNO7zivKtId7TPHtH8UkNYaOv9/1MVATftYm7EDwh4QmtaJY1WB3kQ==",
+            "license": "MIT"
+        },
+        {
+            "version": "3.29.12",
+            "totalBytes": 3868595,
+            "totalSize": "3.7 MB",
+            "fileCount": 368,
+            "tarballBytes": 1028134,
+            "tarballSize": "1004 KB",
+            "publishedAt": "2026-12-23T06:44:56.309Z",
+            "registryUnpackedBytes": 3868595,
+            "shasum": "79f247a22ee061d34e9bd89bba1de105ad5565a9",
+            "integrity": "sha512-3IOwkVJcernN3Neg0ff5YZZH4yyzpNb3M2Cp1ap18UJEAAGXaVSYMG7FENVdm2SZuuPc7YkbGHAW6dZiuKjA8Q==",
             "license": "MIT"
         }
     ]
