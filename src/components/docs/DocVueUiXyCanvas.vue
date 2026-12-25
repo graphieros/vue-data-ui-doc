@@ -360,7 +360,11 @@ const config = computed({
                     },
                     line: {
                         cutNullValues: true,
-                        plots: { show: true, radiusRatio: 1 },
+                        plots: {
+                            show: true,
+                            radiusRatio: 1,
+                            hideAboveMaxSerieLength: 62,
+                        },
                     },
                     bar: { gradient: { show: true } },
                     area: { opacity: 60 },

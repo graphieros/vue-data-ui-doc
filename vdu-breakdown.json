@@ -1,19 +1,19 @@
 {
   "folder": "node_modules/vue-data-ui",
-  "totalBytes": 3868595,
+  "totalBytes": 3869409,
   "totalSize": "3.7 MB",
   "fileCount": 368,
   "byExtension": [
     {
       "extension": ".js",
       "files": 283,
-      "bytes": 3038157,
+      "bytes": 3038537,
       "size": "2.9 MB"
     },
     {
       "extension": ".d.ts",
       "files": 79,
-      "bytes": 473754,
+      "bytes": 474188,
       "size": "463 KB"
     },
     {
@@ -57,7 +57,7 @@
     {
       "path": "dist/types/vue-data-ui.d.ts",
       "filename": "vue-data-ui",
-      "bytes": 404230,
+      "bytes": 404664,
       "size": "395 KB",
       "extension": ".d.ts"
     },
@@ -85,7 +85,7 @@
     {
       "path": "dist/useConfig.js",
       "filename": "useConfig",
-      "bytes": 89232,
+      "bytes": 89259,
       "size": "87 KB",
       "extension": ".js"
     },
@@ -134,8 +134,8 @@
     {
       "path": "dist/vue-ui-xy-canvas.js",
       "filename": "vue-ui-xy-canvas",
-      "bytes": 56702,
-      "size": "55 KB",
+      "bytes": 56977,
+      "size": "56 KB",
       "extension": ".js"
     },
     {
@@ -246,7 +246,7 @@
     {
       "path": "dist/SlicerPreview.js",
       "filename": "SlicerPreview",
-      "bytes": 39829,
+      "bytes": 39907,
       "size": "39 KB",
       "extension": ".js"
     },

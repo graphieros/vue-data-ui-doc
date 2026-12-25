@@ -848,6 +848,15 @@ export function createVueUiXyCanvasDefaults() {
                 category: "line",
             },
             {
+                key: "style.chart.line.plots.hideAboveMaxSerieLength",
+                def: 62,
+                type: "number",
+                min: 0,
+                max: 1000,
+                label: ["dot", "is", "hide above max serie length"],
+                category: "line",
+            },
+            {
                 key: "style.chart.area.opacity",
                 def: 60,
                 type: "range",

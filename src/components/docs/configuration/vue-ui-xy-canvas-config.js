@@ -954,6 +954,19 @@ export function createVueUiXyCanvasConfigFields({
                                                         return forceChartUpdate();
                                                     },
                                                 },
+                                                {
+                                                    name: "hideAboveMaxSerieLength",
+                                                    attr: "style.chart.line.plots.hideAboveMaxSerieLength",
+                                                    type: "number",
+                                                    defaultVal: "62",
+                                                    min: 0,
+                                                    max: 1000,
+                                                    comment:
+                                                        "Hide the plots of line series when the number of visible datapoints (after zoom and downsampling) exceeds this value. Series of type 'plot' are not affected. Use null to never hide plots.",
+                                                    onChange: (..._args) => {
+                                                        return forceChartUpdate();
+                                                    },
+                                                },
                                             ],
                                         },
                                     ],

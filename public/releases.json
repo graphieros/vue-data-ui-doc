@@ -1,5 +1,16 @@
 [
     {
+        "version": "v 3.29.13",
+        "date": "2026-12-25",
+        "updates": [
+            {
+                "component": "VueUiXyCanvas",
+                "description": "Size minimap when enabled after mount, hide line plots above 62 datapoints",
+                "link": "/docs#vue-ui-xy-canvas"
+            }
+        ]
+    },
+    {
         "version": "v 3.29.12",
         "date": "2026-12-23",
         "updates": [
