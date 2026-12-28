@@ -1,5 +1,26 @@
 [
     {
+        "version": "v 3.29.14",
+        "date": "2026-12-28",
+        "updates": [
+            {
+                "component": "VueUiRidgeline",
+                "description": "Fix broken CSV export",
+                "link": "/docs#vue-ui-ridgeline"
+            },
+            {
+                "component": "VueUiRidgeline",
+                "description": "null values no longer crash the data table",
+                "link": "/docs#vue-ui-ridgeline"
+            },
+            {
+                "component": "Other",
+                "description": "Performance improvements",
+                "link": ""
+            }
+        ]
+    },
+    {
         "version": "v 3.29.13",
         "date": "2026-12-25",
         "updates": [
