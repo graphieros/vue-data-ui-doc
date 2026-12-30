@@ -1,20 +1,20 @@
 {
   "folder": "node_modules/vue-data-ui",
-  "totalBytes": 3848401,
+  "totalBytes": 3854639,
   "totalSize": "3.7 MB",
-  "fileCount": 357,
+  "fileCount": 359,
   "byExtension": [
     {
       "extension": ".js",
-      "files": 272,
-      "bytes": 3017529,
+      "files": 274,
+      "bytes": 3022331,
       "size": "2.9 MB"
     },
     {
       "extension": ".d.ts",
       "files": 79,
-      "bytes": 474188,
-      "size": "463 KB"
+      "bytes": 475624,
+      "size": "464 KB"
     },
     {
       "extension": ".css",
@@ -57,8 +57,8 @@
     {
       "path": "dist/types/vue-data-ui.d.ts",
       "filename": "vue-data-ui",
-      "bytes": 404664,
-      "size": "395 KB",
+      "bytes": 406100,
+      "size": "397 KB",
       "extension": ".d.ts"
     },
     {
@@ -71,7 +71,7 @@
     {
       "path": "dist/vue-ui-xy.js",
       "filename": "vue-ui-xy",
-      "bytes": 162696,
+      "bytes": 162968,
       "size": "159 KB",
       "extension": ".js"
     },
@@ -85,28 +85,28 @@
     {
       "path": "dist/useConfig.js",
       "filename": "useConfig",
-      "bytes": 89262,
+      "bytes": 89367,
       "size": "87 KB",
       "extension": ".js"
     },
     {
       "path": "dist/vue-ui-stackbar.js",
       "filename": "vue-ui-stackbar",
-      "bytes": 81199,
-      "size": "79 KB",
+      "bytes": 81523,
+      "size": "80 KB",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/vue-ui-stackline.js",
+      "filename": "vue-ui-stackline",
+      "bytes": 70236,
+      "size": "69 KB",
       "extension": ".js"
     },
     {
       "path": "dist/vue-ui-annotator.js",
       "filename": "vue-ui-annotator",
       "bytes": 70074,
-      "size": "68 KB",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/vue-ui-stackline.js",
-      "filename": "vue-ui-stackline",
-      "bytes": 70006,
       "size": "68 KB",
       "extension": ".js"
     },
@@ -153,6 +153,13 @@
       "extension": ".js"
     },
     {
+      "path": "dist/vue-ui-candlestick.js",
+      "filename": "vue-ui-candlestick",
+      "bytes": 53903,
+      "size": "53 KB",
+      "extension": ".js"
+    },
+    {
       "path": "dist/vue-ui-donut.js",
       "filename": "vue-ui-donut",
       "bytes": 53808,
@@ -170,13 +177,6 @@
       "path": "dist/BaseIcon.js",
       "filename": "BaseIcon",
       "bytes": 53575,
-      "size": "52 KB",
-      "extension": ".js"
-    },
-    {
-      "path": "dist/vue-ui-candlestick.js",
-      "filename": "vue-ui-candlestick",
-      "bytes": 53535,
       "size": "52 KB",
       "extension": ".js"
     },
@@ -230,16 +230,16 @@
       "extension": ".js"
     },
     {
-      "path": "dist/vue-ui-hill.js",
-      "filename": "vue-ui-hill",
-      "bytes": 40794,
+      "path": "dist/vue-ui-xy.js",
+      "filename": "vue-ui-xy",
+      "bytes": 40917,
       "size": "40 KB",
       "extension": ".js"
     },
     {
-      "path": "dist/vue-ui-xy.js",
-      "filename": "vue-ui-xy",
-      "bytes": 40556,
+      "path": "dist/vue-ui-hill.js",
+      "filename": "vue-ui-hill",
+      "bytes": 40794,
       "size": "40 KB",
       "extension": ".js"
     },
@@ -573,16 +573,16 @@
       "extension": ".js"
     },
     {
-      "path": "dist/useObjectBindings.js",
-      "filename": "useObjectBindings",
-      "bytes": 10493,
+      "path": "dist/StackChartTable.js",
+      "filename": "StackChartTable",
+      "bytes": 10499,
       "size": "10 KB",
       "extension": ".js"
     },
     {
-      "path": "dist/StackChartTable.js",
-      "filename": "StackChartTable",
-      "bytes": 10289,
+      "path": "dist/useObjectBindings.js",
+      "filename": "useObjectBindings",
+      "bytes": 10493,
       "size": "10 KB",
       "extension": ".js"
     },
@@ -1084,6 +1084,13 @@
       "extension": ".js"
     },
     {
+      "path": "dist/timeLabelOverlap.js",
+      "filename": "timeLabelOverlap",
+      "bytes": 1996,
+      "size": "1.9 KB",
+      "extension": ".js"
+    },
+    {
       "path": "dist/vue_ui_graph.js",
       "filename": "vue_ui_graph",
       "bytes": 1972,
@@ -1203,17 +1210,17 @@
       "extension": ".js"
     },
     {
-      "path": "dist/vue_ui_tiremarks.js",
-      "filename": "vue_ui_tiremarks",
-      "bytes": 1487,
+      "path": "dist/useTimeLabelCollider.js",
+      "filename": "useTimeLabelCollider",
+      "bytes": 1508,
       "size": "1.5 KB",
       "extension": ".js"
     },
     {
-      "path": "dist/useTimeLabelCollider.js",
-      "filename": "useTimeLabelCollider",
-      "bytes": 1471,
-      "size": "1.4 KB",
+      "path": "dist/vue_ui_tiremarks.js",
+      "filename": "vue_ui_tiremarks",
+      "bytes": 1487,
+      "size": "1.5 KB",
       "extension": ".js"
     },
     {
@@ -1417,6 +1424,13 @@
       "filename": "vue-ui-pattern-seed",
       "bytes": 900,
       "size": "900 B",
+      "extension": ".js"
+    },
+    {
+      "path": "dist/useTimeLabelOverlap.js",
+      "filename": "useTimeLabelOverlap",
+      "bytes": 899,
+      "size": "899 B",
       "extension": ".js"
     },
     {
