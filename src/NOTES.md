@@ -1,32 +1,51 @@
-## VueUiStackbar: 3D bars (cavalier perspective)
+## New `avoidOverlap` option for time labels
 
-Enable `style.chart.bars.perspective.show` to give bars a 3D projection.
+Available in `VueUiXy`, `VueUiStackbar`, `VueUiStackline` and `VueUiCandlestick`.
 
-Perspective is off by default. When enabled, it projects to the right by 12 SVG units. Set `direction` to `'left'` or `'right'` and use `depth` to control the offset. The effective depth is limited to half the smaller plot dimension so there is room for the bar fronts.
+When `showFirstAndLast` was combined with `showOnlyAtModulo`, the last labels could overlap or be unevenly spaced. With `avoidOverlap`, labels are spread as evenly as possible between the first and the last, and fewer are shown when space is limited.
 
-The floor is shown by default when perspective is enabled. It sits at zero and tints the portions of below-zero faces it crosses. Use `floor.show`, `floor.color`, `floor.opacity` to customize it.
+This option is opt-in: existing charts are unchanged.
 
-Perspective works on vertical and horizontal layouts, as well as for the classic or weterfall variants.
-
-```ts
-const config = computed<VueUiStackbarConfig>(() => ({
-    style: {
-        chart: {
-            bars: {
-                perspective: {
-                    show: true,
-                    direction: "right",
-                    depth: 16,
-                    floor: {
-                        show: true,
-                        color: "#64748B",
-                        opacity: 0.2,
+```js
+// VueUiXy
+const config = {
+    chart: {
+        grid: {
+            labels: {
+                xAxisLabels: {
+                    showOnlyAtModulo: true,
+                    modulo: 4,
+                    avoidOverlap: {
+                        enable: true, // default: false
+                        minGap: 8, // minimum space between labels
                     },
                 },
             },
         },
     },
-}));
+};
 ```
 
-Docs are up to date
+For 30 daily datapoints:
+
+```
+Before: 1  5  9  13  17  21  25  29 30
+After:  1  5  9  13   18  22  26   30
+```
+
+Where to find it in the other charts:
+
+```js
+// VueUiStackbar, VueUiStackline
+style.chart.grid.x.timeLabels.avoidOverlap;
+
+// VueUiCandlestick
+style.layout.grid.xAxis.dataLabels.avoidOverlap;
+```
+
+Good to know:
+
+- `modulo` becomes the preferred density.
+- Labels stay horizontal instead of using `autoRotate`. A custom `rotation` is respected.
+- `showOnlyFirstAndLast` takes precedence over `avoidOverlap`.
+- With a custom `#time-label` slot, spacing is based on the default label text. Increase `minGap` if your content is larger.

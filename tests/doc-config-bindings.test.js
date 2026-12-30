@@ -245,9 +245,15 @@ test("all XY fields bind to the actual light/dark presets and installed defaults
     assert.equal(
         flattenFields(fields).filter((field) => field.name && !field.component)
             .length,
-        425,
+        427,
     );
-    assert.equal(allPaths.length, 365);
+    assert.equal(allPaths.length, 367);
+    for (const property of ["enable", "minGap"])
+        assert.ok(
+            allPaths.includes(
+                `chart.grid.labels.xAxisLabels.avoidOverlap.${property}`,
+            ),
+        );
     assert.ok(allPaths.includes("a11y.includeTable"));
     assert.ok(allPaths.includes("chart.grid.labels.yAxis.scale"));
     assert.ok(allPaths.includes("chart.grid.labels.yAxis.symlogConstant"));

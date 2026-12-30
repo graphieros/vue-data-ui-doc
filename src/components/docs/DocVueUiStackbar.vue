@@ -8,6 +8,7 @@ import Box from "../Box.vue";
 import { CopyIcon } from "vue-tabler-icons";
 import { useMainStore } from "../../stores";
 import ThemesVueUiStackbar from "../themes/ThemesVueUiStackbar.vue";
+import UcStackbarAvoidOverlap from "../useCases/uc-stackbar-avoid-overlap.vue";
 import ResponsiveUnit from "./responsive/ResponsiveUnit.vue";
 import { useConfig } from "../../assets/useConfig";
 import BaseAttr from "../BaseAttr.vue";
@@ -486,6 +487,7 @@ const config = computed({
                                 values: monthValues.value,
                                 showOnlyFirstAndLast: false,
                                 showFirstAndLast: true,
+                                avoidOverlap: { enable: false, minGap: 8 },
                                 datetimeFormatter: {
                                     enable: true,
                                     locale: "en",
@@ -1013,6 +1015,7 @@ const waterfallExplain = ref({
             showEmits
             showSlots
             showTooltip
+            showUseCases
             showThemes
             showResponsive
             showPatterns
@@ -1261,6 +1264,10 @@ const waterfallExplain = ref({
                     content=".vue-data-ui-custom-tooltip{ }"
                 />
             </template>
+            <template #use-cases>
+                <UcStackbarAvoidOverlap />
+            </template>
+
             <template #themes>
                 <ThemesVueUiStackbar
                     :is-waterfall="isWaterfall"

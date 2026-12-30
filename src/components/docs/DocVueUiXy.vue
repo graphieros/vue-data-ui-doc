@@ -457,6 +457,7 @@ const config = computed({
                             show: true,
                             showOnlyFirstAndLast: false,
                             showFirstAndLast: true,
+                            avoidOverlap: { enable: false, minGap: 8 },
                             values: monthValues.value,
                             datetimeFormatter: {
                                 enable: true,

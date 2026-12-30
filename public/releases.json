@@ -1,5 +1,31 @@
 [
     {
+        "version": "v 3.29.15",
+        "date": "2026-12-30",
+        "updates": [
+            {
+                "component": "VueUiXy",
+                "description": "Add config.chart.grid.labels.xAxisLabels.avoidOverlap to evenly space time labels so they never overlap",
+                "link": "/docs#vue-ui-xy"
+            },
+            {
+                "component": "VueUiCandlestick",
+                "description": "Add config.style.layout.grid.xAxis.dataLabels.avoidOverlap to evenly space time labels so they never overlap",
+                "link": "/docs#vue-ui-candlestick"
+            },
+            {
+                "component": "VueUiStackbar",
+                "description": "Add config.style.chart.grid.x.timeLabels.avoidOverlap to evenly space time labels so they never overlap",
+                "link": "/docs#vue-ui-stackbar"
+            },
+            {
+                "component": "VueUiStackline",
+                "description": "Add config.style.chart.grid.x.timeLabels.avoidOverlap to evenly space time labels so they never overlap",
+                "link": "/docs#vue-ui-stackline"
+            }
+        ]
+    },
+    {
         "version": "v 3.29.14",
         "date": "2026-12-28",
         "updates": [

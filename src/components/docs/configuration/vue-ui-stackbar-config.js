@@ -2028,6 +2028,33 @@ export function createVueUiStackbarConfigFields({
                                                                 "Since v.3.25.0",
                                                         },
                                                         {
+                                                            attr: "avoidOverlap",
+                                                            level: 6,
+                                                            title: "style.chart.grid.x.timeLabels.avoidOverlap",
+                                                            children: [
+                                                                {
+                                                                    name: "enable",
+                                                                    attr: "style.chart.grid.x.timeLabels.avoidOverlap.enable",
+                                                                    type: "checkbox",
+                                                                    defaultVal:
+                                                                        "false",
+                                                                    comment:
+                                                                        "Since v3.29.15. Evenly space time labels so they never overlap. Replaces autoRotate when enabled. Has no effect when showOnlyFirstAndLast is true.",
+                                                                },
+                                                                {
+                                                                    name: "minGap",
+                                                                    attr: "style.chart.grid.x.timeLabels.avoidOverlap.minGap",
+                                                                    type: "number",
+                                                                    defaultVal:
+                                                                        "8",
+                                                                    min: 0,
+                                                                    max: 100,
+                                                                    comment:
+                                                                        "Since v3.29.15. Minimum free space between two labels",
+                                                                },
+                                                            ],
+                                                        },
+                                                        {
                                                             attr: "datetimeFormatter",
                                                             level: 6,
                                                             title: "style.chart.grid.x.timeLabels.datetimeFormatter",

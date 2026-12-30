@@ -787,6 +787,22 @@ export function createVueUiXyDefaults() {
                 label: ["rotation", "is", "angle (auto)"],
                 category: "grid",
             },
+            {
+                key: "chart.grid.labels.xAxisLabels.avoidOverlap.enable",
+                def: false,
+                type: "checkbox",
+                label: ["xAxisLabel", "avoid overlap", "is", "show"],
+                category: "grid",
+            },
+            {
+                key: "chart.grid.labels.xAxisLabels.avoidOverlap.minGap",
+                def: 8,
+                type: "number",
+                min: 0,
+                max: 100,
+                label: ["xAxisLabel", "avoid overlap", "is", "min gap"],
+                category: "grid",
+            },
 
             {
                 key: "chart.grid.labels.xAxis.showBaseline",

@@ -737,6 +737,31 @@ export function createVueUiXyConfigFields(
                                             comment: "Since v.3.25.0",
                                         },
                                         {
+                                            attr: "avoidOverlap",
+                                            level: 5,
+                                            title: "chart.grid.labels.xAxisLabels.avoidOverlap",
+                                            children: [
+                                                {
+                                                    name: "enable",
+                                                    attr: "chart.grid.labels.xAxisLabels.avoidOverlap.enable",
+                                                    type: "checkbox",
+                                                    defaultVal: "false",
+                                                    comment:
+                                                        "Since v3.29.15. Evenly space time labels so they never overlap. Replaces autoRotate when enabled. Has no effect when showOnlyFirstAndLast is true.",
+                                                },
+                                                {
+                                                    name: "minGap",
+                                                    attr: "chart.grid.labels.xAxisLabels.avoidOverlap.minGap",
+                                                    type: "number",
+                                                    defaultVal: "8",
+                                                    min: 0,
+                                                    max: 100,
+                                                    comment:
+                                                        "Since v3.29.15. Minimum free space between two labels",
+                                                },
+                                            ],
+                                        },
+                                        {
                                             name: "color",
                                             attr: "chart.grid.labels.xAxisLabels.color",
                                             type: "color",

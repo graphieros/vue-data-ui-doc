@@ -8,6 +8,7 @@ import Box from "../Box.vue";
 import { CopyIcon } from "vue-tabler-icons";
 import { useMainStore } from "../../stores";
 import ThemesVueUiStackline from "../themes/ThemesVueUiStackline.vue";
+import UcStacklineAvoidOverlap from "../useCases/uc-stackline-avoid-overlap.vue";
 import ResponsiveUnit from "./responsive/ResponsiveUnit.vue";
 import { useConfig } from "../../assets/useConfig";
 import BaseAttr from "../BaseAttr.vue";
@@ -395,6 +396,7 @@ const config = computed({
                                 values: monthValues.value,
                                 showOnlyFirstAndLast: false,
                                 showFirstAndLast: true,
+                                avoidOverlap: { enable: false, minGap: 8 },
                                 datetimeFormatter: {
                                     enable: true,
                                     locale: "en",
@@ -774,6 +776,7 @@ const customFormatCode =
             showEmits
             showSlots
             showTooltip
+            showUseCases
             showThemes
             showResponsive
             showPatterns
@@ -1009,6 +1012,10 @@ const customFormatCode =
                     language="css"
                     content=".vue-data-ui-custom-tooltip{ }"
                 />
+            </template>
+
+            <template #use-cases>
+                <UcStacklineAvoidOverlap />
             </template>
 
             <template #themes>

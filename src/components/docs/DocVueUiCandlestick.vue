@@ -9,6 +9,7 @@ import Box from "../Box.vue";
 import { CopyIcon } from "vue-tabler-icons";
 import { useMainStore } from "../../stores";
 import ThemesVueUiCandlestick from "../themes/ThemesVueUiCandlestick.vue";
+import UcCandlestickAvoidOverlap from "../useCases/uc-candlestick-avoid-overlap.vue";
 import ResponsiveUnit from "./responsive/ResponsiveUnit.vue";
 import { useConfig } from "../../assets/useConfig";
 import BaseDocHeaderActions from "../BaseDocHeaderActions.vue";
@@ -138,6 +139,7 @@ const config = computed({
                                 },
                                 showOnlyFirstAndLast: false,
                                 showFirstAndLast: true,
+                                avoidOverlap: { enable: false, minGap: 8 },
                                 showOnlyAtModulo: true,
                                 modulo: 12,
                             },
@@ -558,6 +560,7 @@ const customFormatCode =
             showCallbacks
             showSlots
             showTooltip
+            showUseCases
             showThemes
             showResponsive
             showZoomState
@@ -748,6 +751,10 @@ const customFormatCode =
                     language="css"
                     content=".vue-data-ui-custom-tooltip{ }"
                 />
+            </template>
+
+            <template #use-cases>
+                <UcCandlestickAvoidOverlap />
             </template>
 
             <template #themes>

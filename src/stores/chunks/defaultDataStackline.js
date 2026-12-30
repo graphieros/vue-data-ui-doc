@@ -1398,6 +1398,22 @@ export function createVueUiStacklineDefaults() {
                 label: ["time", "labels", "auto rotate", "is", "angle"],
                 category: "grid",
             },
+            {
+                key: "style.chart.grid.x.timeLabels.avoidOverlap.enable",
+                def: false,
+                type: "checkbox",
+                label: ["time", "labels", "avoid overlap", "is", "show"],
+                category: "grid",
+            },
+            {
+                key: "style.chart.grid.x.timeLabels.avoidOverlap.minGap",
+                def: 8,
+                type: "number",
+                min: 0,
+                max: 100,
+                label: ["time", "labels", "avoid overlap", "is", "min gap"],
+                category: "grid",
+            },
 
             {
                 key: "style.chart.grid.y.showAxis",

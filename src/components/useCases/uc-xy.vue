@@ -11,6 +11,8 @@ import CodeParser from "../customization/CodeParser.vue";
 import Tchernob from "./Tchernob.vue";
 import XyScaleComparison from "./XyScaleComparison.vue";
 import { xyScales } from "../../translations/xyScales.js";
+import UcXyAvoidOverlap from "./uc-xy-avoid-overlap.vue";
+import { avoidOverlapTranslations } from "../../translations/avoidOverlap.js";
 
 onMounted(() => {
     window.Prism = window.Prism || {};
@@ -128,6 +130,12 @@ const useCaseLinks = computed(() => [
         id: "xy-case-scales",
         label: (xyScales[store.lang] || xyScales.en).title,
     },
+    {
+        id: "xy-case-avoid-overlap",
+        label: (
+            avoidOverlapTranslations[store.lang] || avoidOverlapTranslations.en
+        ).title,
+    },
     { id: "xy-case-share", label: shareX.value[store.lang] },
     { id: "xy-case-timeline", label: "Timeline" },
     { id: "xy-case-fixed", label: cases.XY_FIXED_SCALE.title[store.lang] },
@@ -163,6 +171,7 @@ function jumpToUseCase(id) {
         </button>
     </nav>
     <XyScaleComparison id="xy-case-scales" class="scroll-mt-40" />
+    <UcXyAvoidOverlap id="xy-case-avoid-overlap" class="scroll-mt-40" />
     <UseCaseTitle id="xy-case-share" class="scroll-mt-40">
         <template #title>
             <div>

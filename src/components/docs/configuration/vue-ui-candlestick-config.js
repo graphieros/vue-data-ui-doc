@@ -749,6 +749,33 @@ export function createVueUiCandlestickConfigFields({
                                                                 "Since v3.25.0",
                                                         },
                                                         {
+                                                            attr: "avoidOverlap",
+                                                            level: 6,
+                                                            title: "style.layout.grid.xAxis.dataLabels.avoidOverlap",
+                                                            children: [
+                                                                {
+                                                                    name: "enable",
+                                                                    attr: "style.layout.grid.xAxis.dataLabels.avoidOverlap.enable",
+                                                                    type: "checkbox",
+                                                                    defaultVal:
+                                                                        "false",
+                                                                    comment:
+                                                                        "Since v3.29.15. Evenly space time labels so they never overlap. Replaces autoRotate when enabled. Has no effect when showOnlyFirstAndLast is true.",
+                                                                },
+                                                                {
+                                                                    name: "minGap",
+                                                                    attr: "style.layout.grid.xAxis.dataLabels.avoidOverlap.minGap",
+                                                                    type: "number",
+                                                                    defaultVal:
+                                                                        "8",
+                                                                    min: 0,
+                                                                    max: 100,
+                                                                    comment:
+                                                                        "Since v3.29.15. Minimum free space between two labels",
+                                                                },
+                                                            ],
+                                                        },
+                                                        {
                                                             name: "showOnlyAtModulo",
                                                             attr: "style.layout.grid.xAxis.dataLabels.showOnlyAtModulo",
                                                             type: "checkbox",
