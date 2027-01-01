@@ -1,13 +1,13 @@
 {
   "folder": "node_modules/vue-data-ui",
-  "totalBytes": 3915139,
+  "totalBytes": 3915137,
   "totalSize": "3.7 MB",
   "fileCount": 365,
   "byExtension": [
     {
       "extension": ".js",
       "files": 279,
-      "bytes": 3068588,
+      "bytes": 3068587,
       "size": "2.9 MB"
     },
     {
@@ -37,7 +37,7 @@
     {
       "extension": ".json",
       "files": 1,
-      "bytes": 4126,
+      "bytes": 4125,
       "size": "4.0 KB"
     },
     {
@@ -750,7 +750,7 @@
     {
       "path": "package.json",
       "filename": "package",
-      "bytes": 4126,
+      "bytes": 4125,
       "size": "4.0 KB",
       "extension": ".json"
     },
@@ -2605,8 +2605,8 @@
     {
       "path": "dist/package.js",
       "filename": "package",
-      "bytes": 31,
-      "size": "31 B",
+      "bytes": 30,
+      "size": "30 B",
       "extension": ".js"
     }
   ]

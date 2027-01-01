@@ -1,8 +1,8 @@
 {
     "package": "vue-data-ui",
-    "generatedAt": "2026-12-30T15:14:27.049Z",
-    "versionCount": 1307,
-    "successfulCount": 1307,
+    "generatedAt": "2027-01-01T06:23:11.094Z",
+    "versionCount": 1308,
+    "successfulCount": 1308,
     "failedCount": 0,
     "versions": [
         {
@@ -16992,6 +16992,19 @@
             "registryUnpackedBytes": 3854639,
             "shasum": "edcd9916d0838d876b5102a2fc279b757840b1c3",
             "integrity": "sha512-sNTWTA32EL7Mgmsi7aPrPE1Txyid14s3sX4mzpbmBqAcR7D0xuEHFXXVW2dz5Bm/94zPOD/pD4Z0ZPaqWrqIQg==",
+            "license": "MIT"
+        },
+        {
+            "version": "3.30.0",
+            "totalBytes": 3915137,
+            "totalSize": "3.7 MB",
+            "fileCount": 365,
+            "tarballBytes": 1040918,
+            "tarballSize": "1017 KB",
+            "publishedAt": "2027-01-01T05:59:34.935Z",
+            "registryUnpackedBytes": 3915137,
+            "shasum": "61de6602d75904276a8361988aaacb171a5d1a4f",
+            "integrity": "sha512-CC+xuhyMvFBwfReYqpIBF+KuVNm5/vSpztDVm1TN8lFqiMDXWtj8+69A/Vh0hNDp0c1scxit9OwUsrgJq2MCZQ==",
             "license": "MIT"
         }
     ]
