@@ -407,6 +407,19 @@ const smallMenu = ref([
         component: "Treemap",
     },
     {
+        route: "/docs#vue-ui-sunburst",
+        icon: "chartSunburst",
+        cssClasses: "",
+        isSelected: isSelected,
+        tooltipContent: "Sunburst",
+        thumb: new URL("../assets/thumb_sunburst.png", import.meta.url).href,
+        thumbLight: new URL(
+            "../assets/thumb_sunburst_light.png",
+            import.meta.url,
+        ).href,
+        component: "Sunburst",
+    },
+    {
         route: "/docs#vue-ui-rings",
         icon: "chartRings",
         cssClasses: "",
@@ -1125,6 +1138,13 @@ const sideMenuItems = computed(() => {
                     icon: "chartTreemap",
                     description:
                         translations.value.docs.tooltips.treemap[store.lang],
+                },
+                {
+                    route: "/docs#vue-ui-sunburst",
+                    componentName: "Sunburst",
+                    icon: "chartSunburst",
+                    description:
+                        translations.value.docs.tooltips.sunburst[store.lang],
                 },
                 {
                     route: "/docs#vue-ui-rings",

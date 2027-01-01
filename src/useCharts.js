@@ -555,6 +555,19 @@ export default function useCharts() {
                 ],
                 singleTaxinomy: "hierarchy",
             },
+            VueUiSunburst: {
+                icon: "chartSunburst",
+                link: "/docs#vue-ui-sunburst",
+                description:
+                    translations.value.docs.tooltips.sunburst[store.lang],
+                taxinomy: [
+                    "comparisons",
+                    "proportions",
+                    "hierarchy",
+                    "partToAWhole",
+                ],
+                singleTaxinomy: "hierarchy",
+            },
             VueUiCirclePack: {
                 icon: "chartCirclePack",
                 link: "/docs#vue-ui-circle-pack",

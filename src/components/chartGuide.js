@@ -24,6 +24,7 @@ export const dataShapes = {
     ],
     hierarchy: [
         "VueUiTreemap",
+        "VueUiSunburst",
         "VueUiCirclePack",
         "VueUiDag",
         "VueUiNestedDonuts",

@@ -473,6 +473,19 @@ const categories = computed(() => {
             raterId: "vue_ui_treemap",
         },
         {
+            link: "vue-ui-sunburst",
+            icon: "chartSunburst",
+            component: "VueUiSunburst",
+            thumb: new URL("../assets/thumb_sunburst.png", import.meta.url)
+                .href,
+            thumbLight: new URL(
+                "../assets/thumb_sunburst_light.png",
+                import.meta.url,
+            ).href,
+            description: translations.value.docs.tooltips.sunburst,
+            raterId: "vue_ui_sunburst",
+        },
+        {
             link: "vue-ui-history-plot",
             icon: "chartHistoryPlot",
             component: "VueUiHistoryPlot",
@@ -1200,6 +1213,57 @@ function makeMapLinks({ data }) {
                                         :dataset="example.dataset"
                                         :config="exampleConfig(example)"
                                     >
+                                        <template
+                                            #center="{
+                                                svg,
+                                                name,
+                                                displayValue,
+                                                isDrilled,
+                                            }"
+                                            v-if="
+                                                example.component ===
+                                                    'VueUiSunburst' &&
+                                                example.useCenterSlot
+                                            "
+                                        >
+                                            <g
+                                                text-anchor="middle"
+                                                style="pointer-events: none"
+                                            >
+                                                <circle
+                                                    :cx="svg.cx"
+                                                    :cy="svg.cy"
+                                                    :r="svg.innerRadius * 0.85"
+                                                    fill="#5f8aee20"
+                                                    stroke="#5f8aee"
+                                                />
+                                                <text
+                                                    :x="svg.cx"
+                                                    :y="svg.cy - 6"
+                                                    fill="currentColor"
+                                                >
+                                                    {{ name }}
+                                                </text>
+                                                <text
+                                                    :x="svg.cx"
+                                                    :y="svg.cy + 18"
+                                                    font-size="20"
+                                                    font-weight="bold"
+                                                    fill="currentColor"
+                                                >
+                                                    {{ displayValue }}
+                                                </text>
+                                                <text
+                                                    v-if="isDrilled"
+                                                    :x="svg.cx"
+                                                    :y="svg.cy + 38"
+                                                    font-size="12"
+                                                    fill="currentColor"
+                                                >
+                                                    ↩
+                                                </text>
+                                            </g>
+                                        </template>
                                         <template
                                             #group-label="{ group }"
                                             v-if="

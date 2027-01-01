@@ -85,6 +85,7 @@ const options = Object.entries({
     vue_ui_timer: "lap",
     vue_ui_tiremarks: "chartTiremarks",
     vue_ui_treemap: "chartTreemap",
+    vue_ui_sunburst: "chartSunburst",
     vue_ui_horizontal_bar: "chartVerticalBar",
     vue_ui_waffle: "chartWaffle",
     vue_ui_wheel: "chartWheel",

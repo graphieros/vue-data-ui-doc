@@ -1,5 +1,66 @@
 [
     {
+        "version": "v 3.30.0",
+        "date": "2027-01-01",
+        "updates": [
+            {
+                "component": "VueUiSunburst",
+                "description": "Add new component",
+                "link": "/docs#vue-ui-sunburst"
+            },
+            {
+                "component": "VueUiTreemap",
+                "description": "Animate zoom and legend toggles",
+                "link": "/docs#vue-ui-treemap"
+            },
+            {
+                "component": "VueUiDonut",
+                "description": "Smoother animation when toggling series from the legend. Fix data labels placement for small arcs when series are hidden",
+                "link": "/docs#vue-ui-donut"
+            },
+            {
+                "component": "VueUiNestedDonuts",
+                "description": "Smoother animation when toggling series from the legend",
+                "link": "/docs#vue-ui-nested-donuts"
+            },
+            {
+                "component": "VueUiWaffle",
+                "description": "Smoother animation when toggling series from the legend",
+                "link": "/docs#vue-ui-waffle"
+            },
+            {
+                "component": "VueUiQuickChart",
+                "description": "Smoother animation when toggling series from the legend (donut)",
+                "link": "/docs#vue-ui-quick-chart"
+            },
+            {
+                "component": "VueUiQuadrant",
+                "description": "Smoother zoom animation, with the same duration on all screens",
+                "link": "/docs#vue-ui-quadrant"
+            },
+            {
+                "component": "VueUiRings",
+                "description": "Smoother animation when toggling series from the legend",
+                "link": "/docs#vue-ui-rings"
+            },
+            {
+                "component": "VueUiOnion",
+                "description": "Smoother animation when toggling series from the legend",
+                "link": "/docs#vue-ui-onion"
+            },
+            {
+                "component": "VueUiHorizontalBar",
+                "description": "Smoother animation when toggling series from the legend",
+                "link": "/docs#vue-ui-horizontal-bar"
+            },
+            {
+                "component": "VueUiParallelCoordinatePlot",
+                "description": "Smoother animation when toggling series from the legend",
+                "link": "/docs#vue-ui-parallel-coordinate-plot"
+            }
+        ]
+    },
+    {
         "version": "v 3.29.15",
         "date": "2026-12-30",
         "updates": [

@@ -137,6 +137,7 @@ All consumers below retain their existing imports and now use the adapter:
 - `src/components/docs/DocVueUiThermometer.vue`
 - `src/components/docs/DocVueUiTimer.vue`
 - `src/components/docs/DocVueUiTiremarks.vue`
+- `src/components/docs/DocVueUiSunburst.vue`
 - `src/components/docs/DocVueUiTreemap.vue`
 - `src/components/docs/DocVueUiWaffle.vue`
 - `src/components/docs/DocVueUiWheel.vue`

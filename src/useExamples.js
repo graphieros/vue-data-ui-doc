@@ -6096,6 +6096,708 @@ export default function useExamples() {
         };
     });
 
+    //-------------- VUE-UI-SUNBURST --------------//
+    const DATASET_SUNBURST_BASIC = shallowRef([
+        {
+            name: "Housing",
+            children: [
+                { name: "Rent", value: 1200 },
+                {
+                    name: "Utilities",
+                    children: [
+                        { name: "Electricity", value: 110 },
+                        { name: "Heating", value: 140 },
+                        { name: "Water", value: 60 },
+                        { name: "Internet", value: 40 },
+                    ],
+                },
+                { name: "Insurance", value: 90 },
+            ],
+        },
+        {
+            name: "Food",
+            children: [
+                { name: "Groceries", value: 520 },
+                {
+                    name: "Eating out",
+                    children: [
+                        { name: "Lunches", value: 130 },
+                        { name: "Dinners", value: 110 },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Transport",
+            children: [
+                { name: "Train", value: 180 },
+                {
+                    name: "Car",
+                    children: [
+                        { name: "Fuel", value: 120 },
+                        { name: "Parking", value: 70 },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Leisure",
+            children: [
+                { name: "Travel", value: 210 },
+                { name: "Sports", value: 80 },
+                { name: "Culture", value: 60 },
+            ],
+        },
+        { name: "Savings", value: 400 },
+    ]);
+
+    // Revenue by region, country, channel and product line
+    const DATASET_SUNBURST_DEEP = shallowRef([
+        {
+            name: "Europe",
+            children: [
+                {
+                    name: "France",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Fashion",
+                                    children: [
+                                        {
+                                            name: "Shoes",
+                                            children: [
+                                                { name: "Sneakers", value: 38 },
+                                                { name: "Boots", value: 21 },
+                                                { name: "Sandals", value: 12 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Clothing",
+                                            children: [
+                                                { name: "Jackets", value: 29 },
+                                                { name: "Shirts", value: 24 },
+                                                { name: "Jeans", value: 19 },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Home",
+                                    children: [
+                                        { name: "Kitchen", value: 27 },
+                                        { name: "Lighting", value: 14 },
+                                        { name: "Bedding", value: 18 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Paris", value: 46 },
+                                { name: "Lyon", value: 23 },
+                                { name: "Lille", value: 15 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "Germany",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Electronics",
+                                    children: [
+                                        {
+                                            name: "Audio",
+                                            children: [
+                                                {
+                                                    name: "Headphones",
+                                                    value: 34,
+                                                },
+                                                { name: "Speakers", value: 22 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Computers",
+                                            children: [
+                                                { name: "Laptops", value: 52 },
+                                                { name: "Tablets", value: 26 },
+                                                { name: "Monitors", value: 17 },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Home",
+                                    children: [
+                                        { name: "Kitchen", value: 24 },
+                                        { name: "Garden", value: 19 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Berlin", value: 37 },
+                                { name: "Munich", value: 31 },
+                                { name: "Hamburg", value: 18 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "Spain",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Fashion",
+                                    children: [
+                                        { name: "Shoes", value: 22 },
+                                        { name: "Clothing", value: 27 },
+                                    ],
+                                },
+                                {
+                                    name: "Sports",
+                                    children: [
+                                        { name: "Football", value: 16 },
+                                        { name: "Cycling", value: 13 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Madrid", value: 28 },
+                                { name: "Valencia", value: 14 },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Americas",
+            children: [
+                {
+                    name: "United States",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Electronics",
+                                    children: [
+                                        {
+                                            name: "Phones",
+                                            children: [
+                                                { name: "Handsets", value: 61 },
+                                                { name: "Cases", value: 18 },
+                                                { name: "Chargers", value: 14 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Gaming",
+                                            children: [
+                                                { name: "Consoles", value: 43 },
+                                                { name: "Games", value: 29 },
+                                                {
+                                                    name: "Controllers",
+                                                    value: 13,
+                                                },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Fashion",
+                                    children: [
+                                        { name: "Shoes", value: 36 },
+                                        { name: "Clothing", value: 41 },
+                                    ],
+                                },
+                                {
+                                    name: "Books",
+                                    children: [
+                                        { name: "Fiction", value: 17 },
+                                        { name: "Comics", value: 12 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "New York", value: 58 },
+                                { name: "Chicago", value: 34 },
+                                { name: "Austin", value: 21 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "Canada",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Sports",
+                                    children: [
+                                        {
+                                            name: "Hockey",
+                                            children: [
+                                                { name: "Sticks", value: 13 },
+                                                { name: "Skates", value: 19 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Hiking",
+                                            children: [
+                                                { name: "Tents", value: 12 },
+                                                {
+                                                    name: "Backpacks",
+                                                    value: 16,
+                                                },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                { name: "Home", value: 21 },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Toronto", value: 32 },
+                                { name: "Montreal", value: 25 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "Brazil",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                { name: "Fashion", value: 26 },
+                                { name: "Beauty", value: 19 },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "São Paulo", value: 30 },
+                                { name: "Rio", value: 17 },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Asia",
+            children: [
+                {
+                    name: "China",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Electronics",
+                                    children: [
+                                        {
+                                            name: "Phones",
+                                            children: [
+                                                { name: "Handsets", value: 68 },
+                                                { name: "Earbuds", value: 27 },
+                                                { name: "Chargers", value: 16 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Smart home",
+                                            children: [
+                                                {
+                                                    name: "Robot vacuums",
+                                                    value: 31,
+                                                },
+                                                {
+                                                    name: "Air purifiers",
+                                                    value: 22,
+                                                },
+                                                { name: "Cameras", value: 15 },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Fashion",
+                                    children: [
+                                        {
+                                            name: "Shoes",
+                                            children: [
+                                                { name: "Sneakers", value: 34 },
+                                                { name: "Boots", value: 14 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Clothing",
+                                            children: [
+                                                { name: "Jackets", value: 28 },
+                                                { name: "Dresses", value: 25 },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Beauty",
+                                    children: [
+                                        { name: "Skincare", value: 32 },
+                                        { name: "Makeup", value: 21 },
+                                    ],
+                                },
+                                {
+                                    name: "Food",
+                                    children: [
+                                        { name: "Tea", value: 24 },
+                                        { name: "Snacks", value: 19 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Shanghai", value: 54 },
+                                { name: "Beijing", value: 47 },
+                                { name: "Shenzhen", value: 35 },
+                                { name: "Chengdu", value: 26 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "Japan",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Electronics",
+                                    children: [
+                                        {
+                                            name: "Cameras",
+                                            children: [
+                                                { name: "Lenses", value: 24 },
+                                                { name: "Bodies", value: 31 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Gaming",
+                                            children: [
+                                                { name: "Consoles", value: 33 },
+                                                { name: "Games", value: 22 },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Books",
+                                    children: [
+                                        { name: "Manga", value: 28 },
+                                        { name: "Novels", value: 11 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Tokyo", value: 49 },
+                                { name: "Osaka", value: 27 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "South Korea",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Beauty",
+                                    children: [
+                                        {
+                                            name: "Skincare",
+                                            children: [
+                                                { name: "Creams", value: 23 },
+                                                { name: "Masks", value: 17 },
+                                            ],
+                                        },
+                                        { name: "Makeup", value: 18 },
+                                    ],
+                                },
+                                { name: "Fashion", value: 25 },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Seoul", value: 36 },
+                                { name: "Busan", value: 15 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "India",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                { name: "Phones", value: 29 },
+                                { name: "Clothing", value: 23 },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Mumbai", value: 26 },
+                                { name: "Delhi", value: 22 },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Africa",
+            children: [
+                {
+                    name: "Nigeria",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Electronics",
+                                    children: [
+                                        {
+                                            name: "Phones",
+                                            children: [
+                                                { name: "Handsets", value: 36 },
+                                                { name: "Chargers", value: 13 },
+                                            ],
+                                        },
+                                        {
+                                            name: "Solar",
+                                            children: [
+                                                { name: "Panels", value: 21 },
+                                                {
+                                                    name: "Batteries",
+                                                    value: 16,
+                                                },
+                                            ],
+                                        },
+                                    ],
+                                },
+                                {
+                                    name: "Fashion",
+                                    children: [
+                                        { name: "Clothing", value: 24 },
+                                        { name: "Shoes", value: 15 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Lagos", value: 38 },
+                                { name: "Abuja", value: 19 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "South Africa",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Sports",
+                                    children: [
+                                        { name: "Rugby", value: 17 },
+                                        { name: "Running", value: 14 },
+                                    ],
+                                },
+                                {
+                                    name: "Home",
+                                    children: [
+                                        { name: "Kitchen", value: 18 },
+                                        { name: "Garden", value: 12 },
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Johannesburg", value: 31 },
+                                { name: "Cape Town", value: 27 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "Egypt",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                { name: "Fashion", value: 20 },
+                                { name: "Beauty", value: 16 },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Cairo", value: 29 },
+                                { name: "Alexandria", value: 15 },
+                            ],
+                        },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Oceania",
+            children: [
+                {
+                    name: "Australia",
+                    children: [
+                        {
+                            name: "Online",
+                            children: [
+                                {
+                                    name: "Sports",
+                                    children: [
+                                        {
+                                            name: "Surfing",
+                                            children: [
+                                                { name: "Boards", value: 18 },
+                                                { name: "Wetsuits", value: 14 },
+                                            ],
+                                        },
+                                        { name: "Running", value: 12 },
+                                    ],
+                                },
+                                { name: "Home", value: 16 },
+                            ],
+                        },
+                        {
+                            name: "Stores",
+                            children: [
+                                { name: "Sydney", value: 29 },
+                                { name: "Perth", value: 13 },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    name: "New Zealand",
+                    children: [
+                        { name: "Online", value: 14 },
+                        { name: "Stores", value: 11 },
+                    ],
+                },
+            ],
+        },
+    ]);
+
+    const DATASET_SUNBURST_COLORS = shallowRef([
+        {
+            name: "Renewable",
+            color: "#2E7D32",
+            children: [
+                { name: "Hydro", value: 34, color: "#1976D2" },
+                { name: "Wind", value: 28, color: "#4DB6AC" },
+                {
+                    name: "Solar",
+                    color: "#FBC02D",
+                    children: [
+                        { name: "Rooftop", value: 9 },
+                        { name: "Farms", value: 13 },
+                    ],
+                },
+            ],
+        },
+        {
+            name: "Fossil",
+            color: "#6D4C41",
+            children: [
+                { name: "Gas", value: 26 },
+                { name: "Coal", value: 12 },
+                { name: "Oil", value: 6 },
+            ],
+        },
+        { name: "Nuclear", value: 30, color: "#8E24AA" },
+    ]);
+
+    function createSunburstConfig(layout = {}, subtitle = "Subtitle") {
+        return {
+            table: TABLE.value,
+            style: {
+                chart: {
+                    backgroundColor: colors.value.bg,
+                    color: colors.value.textColor,
+                    legend: {
+                        backgroundColor: colors.value.bg,
+                        color: colors.value.textColor,
+                    },
+                    layout: {
+                        ...layout,
+                        arcs: {
+                            stroke: colors.value.bg,
+                            selected: { stroke: colors.value.bg },
+                            ...layout.arcs,
+                        },
+                        center: {
+                            name: { color: colors.value.textColor },
+                            value: { color: colors.value.textColor },
+                            ...layout.center,
+                        },
+                    },
+                    title: {
+                        text: "Title",
+                        color: colors.value.textColor,
+                        textAlign: "left",
+                        paddingLeft: 12,
+                        subtitle: { text: subtitle },
+                    },
+                    tooltip: {
+                        backgroundColor: colors.value.bg,
+                        color: colors.value.textColor,
+                        borderColor: colors.value.gridStroke,
+                        backgroundOpacity: 70,
+                    },
+                },
+            },
+        };
+    }
+
     //-------------- VUE-UI-HISTORY-MAP --------------//
     const DATASET_HISTORY_PLOT_BASIC = shallowRef([
         {
@@ -16401,6 +17103,149 @@ export default function useExamples() {
                     es: "Usando el slot #group",
                     ko: "#group 슬롯 사용",
                     ar: "استخدام فتحة #group",
+                },
+            },
+            // SUNBURST BASIC
+            {
+                dataset: DATASET_SUNBURST_BASIC.value,
+                config: createSunburstConfig(),
+                component: "VueUiSunburst",
+                icon: "chartSunburst",
+                id: "sunburst-basic",
+                link: "vue-ui-sunburst",
+                description: {
+                    en: "Basic sunburst chart. Click an arc to drill down",
+                    fr: "Graphique sunburst de base. Cliquez sur un arc pour l’explorer",
+                    pt: "Gráfico sunburst básico. Clique num arco para explorá-lo",
+                    de: "Einfaches Sunburst-Diagramm. Klicken Sie auf einen Bogen, um tiefer zu gehen",
+                    zh: "基本旭日图。点击圆弧可下钻",
+                    ja: "基本的なサンバーストチャート。円弧をクリックするとドリルダウンします",
+                    es: "Gráfico sunburst básico. Haga clic en un arco para explorarlo",
+                    ko: "기본 선버스트 차트. 호를 클릭하면 드릴다운됩니다",
+                    ar: "مخطط شمسي أساسي. انقر على قوس للتعمق فيه",
+                },
+            },
+            // SUNBURST TWO RINGS
+            {
+                dataset: DATASET_SUNBURST_BASIC.value,
+                config: createSunburstConfig({ maxDepth: 2 }),
+                component: "VueUiSunburst",
+                icon: "chartSunburst",
+                id: "sunburst-max-depth",
+                link: "vue-ui-sunburst",
+                description: {
+                    en: "Only two visible rings. Deeper levels appear when drilling down",
+                    fr: "Deux anneaux visibles seulement. Les niveaux plus profonds apparaissent en descendant",
+                    pt: "Apenas dois anéis visíveis. Os níveis mais profundos aparecem ao explorar",
+                    de: "Nur zwei sichtbare Ringe. Tiefere Ebenen erscheinen beim Drilldown",
+                    zh: "仅显示两层圆环，下钻时显示更深层级",
+                    ja: "表示するリングは 2 つだけ。より深い階層はドリルダウンで表示されます",
+                    es: "Solo dos anillos visibles. Los niveles más profundos aparecen al explorar",
+                    ko: "두 개의 고리만 표시. 더 깊은 단계는 드릴다운하면 나타납니다",
+                    ar: "حلقتان مرئيتان فقط. تظهر المستويات الأعمق عند التعمق",
+                },
+            },
+            // SUNBURST DEEP DATASET
+            {
+                dataset: DATASET_SUNBURST_DEEP.value,
+                config: createSunburstConfig({
+                    innerRadiusRatio: 0.15,
+                    arcs: { lightenRatio: 0.1 },
+                }),
+                component: "VueUiSunburst",
+                icon: "chartSunburst",
+                id: "sunburst-deep",
+                link: "vue-ui-sunburst",
+                description: {
+                    en: "Deep dataset with six levels. Drill down to reveal the smaller labels",
+                    fr: "Données profondes sur six niveaux. Explorez les arcs pour révéler les petites étiquettes",
+                    pt: "Dados profundos com seis níveis. Explore os arcos para revelar os rótulos menores",
+                    de: "Tiefer Datensatz mit sechs Ebenen. Per Drilldown werden kleinere Beschriftungen sichtbar",
+                    zh: "六层深度数据集。下钻可显示较小的标签",
+                    ja: "6 階層の深いデータセット。ドリルダウンすると小さなラベルが表示されます",
+                    es: "Datos profundos con seis niveles. Explore los arcos para revelar las etiquetas más pequeñas",
+                    ko: "6단계의 깊은 데이터셋. 드릴다운하면 작은 라벨이 표시됩니다",
+                    ar: "مجموعة بيانات عميقة من ستة مستويات. تعمّق لإظهار التسميات الأصغر",
+                },
+            },
+            // SUNBURST LABELS WITH VALUES
+            {
+                dataset: DATASET_SUNBURST_BASIC.value,
+                config: createSunburstConfig({
+                    labels: {
+                        showValue: true,
+                        formatter: ({ value }) =>
+                            new Intl.NumberFormat("en-US", {
+                                style: "currency",
+                                currency: "USD",
+                                maximumFractionDigits: 0,
+                            }).format(value),
+                    },
+                }),
+                component: "VueUiSunburst",
+                icon: "chartSunburst",
+                id: "sunburst-values",
+                link: "vue-ui-sunburst",
+                description: {
+                    en: "Labels with formatted values",
+                    fr: "Étiquettes avec valeurs formatées",
+                    pt: "Rótulos com valores formatados",
+                    de: "Beschriftungen mit formatierten Werten",
+                    zh: "带格式化数值的标签",
+                    ja: "書式設定された値付きのラベル",
+                    es: "Etiquetas con valores formateados",
+                    ko: "서식이 지정된 값이 있는 라벨",
+                    ar: "تسميات بقيم منسقة",
+                },
+            },
+            // SUNBURST CUSTOM COLORS
+            {
+                dataset: DATASET_SUNBURST_COLORS.value,
+                config: createSunburstConfig({ arcs: { lightenRatio: 0.25 } }),
+                component: "VueUiSunburst",
+                icon: "chartSunburst",
+                id: "sunburst-colors",
+                link: "vue-ui-sunburst",
+                description: {
+                    en: "Custom colors. Children without a color get a lighter shade of their parent",
+                    fr: "Couleurs personnalisées. Les enfants sans couleur prennent une teinte plus claire de leur parent",
+                    pt: "Cores personalizadas. Os filhos sem cor recebem um tom mais claro do pai",
+                    de: "Benutzerdefinierte Farben. Untergeordnete Elemente ohne Farbe erhalten einen helleren Ton",
+                    zh: "自定义颜色。未设置颜色的子项使用父级的较浅色调",
+                    ja: "カスタムカラー。色のない子要素は親の明るい色合いになります",
+                    es: "Colores personalizados. Los hijos sin color reciben un tono más claro de su padre",
+                    ko: "사용자 지정 색상. 색상이 없는 하위 항목은 상위 항목의 더 밝은 색조를 사용합니다",
+                    ar: "ألوان مخصصة. تأخذ العناصر الفرعية بلا لون درجة أفتح من لون الأب",
+                },
+            },
+            // SUNBURST CENTER SLOT
+            {
+                dataset: DATASET_SUNBURST_BASIC.value,
+                config: createSunburstConfig({ innerRadiusRatio: 0.35 }),
+                component: "VueUiSunburst",
+                icon: "chartSunburst",
+                id: "sunburst-slot-center",
+                link: "vue-ui-sunburst",
+                useCenterSlot: true,
+                tags: ["#center"],
+                slot: `<template #center="{ svg, name, displayValue, isDrilled }">
+                <g text-anchor="middle" style="pointer-events: none">
+                    <circle :cx="svg.cx" :cy="svg.cy" :r="svg.innerRadius * 0.85" fill="#5f8aee20" stroke="#5f8aee" />
+                    <text :x="svg.cx" :y="svg.cy - 6" fill="currentColor">{{ name }}</text>
+                    <text :x="svg.cx" :y="svg.cy + 18" font-size="20" font-weight="bold" fill="currentColor">{{ displayValue }}</text>
+                    <text v-if="isDrilled" :x="svg.cx" :y="svg.cy + 38" font-size="12" fill="currentColor">↩</text>
+                </g>
+            </template>`,
+                description: {
+                    en: "Using the #center slot",
+                    fr: "Utiliser le slot #center",
+                    pt: "Usando o slot #center",
+                    de: "Den #center-Slot verwenden",
+                    zh: "使用 #center 插槽",
+                    ja: "#center スロットを使用",
+                    es: "Usando el slot #center",
+                    ko: "#center 슬롯 사용",
+                    ar: "استخدام فتحة #center",
                 },
             },
             // BASIC HISTORY PLOT

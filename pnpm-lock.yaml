@@ -188,8 +188,8 @@ importers:
         specifier: ^3.5.48
         version: 3.5.48(typescript@5.9.3)
       vue-data-ui:
-        specifier: 3.29.15
-        version: 3.29.15(jspdf@4.2.1)(vue@3.5.48(typescript@5.9.3))
+        specifier: 3.30.0
+        version: 3.30.0(jspdf@4.2.1)(vue@3.5.48(typescript@5.9.3))
       vue-hi-code:
         specifier: ^1.5.4
         version: 1.5.4(typescript@5.9.3)
@@ -1159,8 +1159,8 @@ packages:
       yaml:
         optional: true
 
-  vue-data-ui@3.29.15:
-    resolution: {integrity: sha512-sNTWTA32EL7Mgmsi7aPrPE1Txyid14s3sX4mzpbmBqAcR7D0xuEHFXXVW2dz5Bm/94zPOD/pD4Z0ZPaqWrqIQg==}
+  vue-data-ui@3.30.0:
+    resolution: {integrity: sha512-CC+xuhyMvFBwfReYqpIBF+KuVNm5/vSpztDVm1TN8lFqiMDXWtj8+69A/Vh0hNDp0c1scxit9OwUsrgJq2MCZQ==}
     peerDependencies:
       jspdf: '>=3.0.1'
       vue: '>=3.3.0'
@@ -1973,7 +1973,7 @@ snapshots:
       jiti: 1.21.7
       napi-windows-process-start-time: 0.1.0
 
-  vue-data-ui@3.29.15(jspdf@4.2.1)(vue@3.5.48(typescript@5.9.3)):
+  vue-data-ui@3.30.0(jspdf@4.2.1)(vue@3.5.48(typescript@5.9.3)):
     dependencies:
       vue: 3.5.48(typescript@5.9.3)
     optionalDependencies:

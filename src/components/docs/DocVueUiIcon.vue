@@ -102,6 +102,7 @@ const icons = ref([
     "chartStackbar",
     "chartStackline",
     "chartStripPlot",
+    "chartSunburst",
     "chartTable",
     "chartTableSparkline",
     "chartThermometer",
@@ -650,10 +651,7 @@ const fancyAnimExample =
                 >
                     {{ selectedIcon }}
                 </div>
-                <button
-                    class="absolute top-2 end-2"
-                    @click="useModal('close')"
-                >
+                <button class="absolute top-2 end-2" @click="useModal('close')">
                     <XIcon class="text-black dark:text-app-green" />
                 </button>
             </div>

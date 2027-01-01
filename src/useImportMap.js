@@ -51,6 +51,7 @@ export function useImportMap(c) {
         VueUiTimer: "vue-ui-timer",
         VueUiTiremarks: "vue-ui-tiremarks",
         VueUiTreemap: "vue-ui-treemap",
+        VueUiSunburst: "vue-ui-sunburst",
         VueUiHorizontalBar: "vue-ui-horizontal-bar",
         VueUiWaffle: "vue-ui-waffle",
         VueUiWheel: "vue-ui-wheel",
@@ -173,6 +174,8 @@ export function useImportMap(c) {
         VueUiTiremarks:
             ", type VueUiTiremarksDataset, type VueUiTiremarksConfig",
         VueUiTreemap: ", type VueUiTreemapDatasetItem, type VueUiTreemapConfig",
+        VueUiSunburst:
+            ", type VueUiSunburstDatasetItem, type VueUiSunburstConfig",
         VueUiWaffle: ", type VueUiWaffleDatasetItem, type VueUiWaffleConfig",
         VueUiWheel: ", type VueUiWheelDataset, type VueUiWheelConfig",
         VueUiWordCloud:
@@ -252,6 +255,7 @@ export function useImportMap(c) {
         VueUiTimer: "",
         VueUiTiremarks: "VueUiTiremarksDataset",
         VueUiTreemap: "VueUiTreemapDatasetItem[]",
+        VueUiSunburst: "VueUiSunburstDatasetItem[]",
         VueUiWaffle: "VueUiWaffleDatasetItem[]",
         VueUiWheel: "VueUiWheelDataset",
         VueUiWordCloud: "VueUiWordCloudDatasetItem[]",
@@ -329,6 +333,7 @@ export function useImportMap(c) {
         VueUiTimer: "VueUiTimerConfig",
         VueUiTiremarks: "VueUiTiremarksConfig",
         VueUiTreemap: "VueUiTreemapConfig",
+        VueUiSunburst: "VueUiSunburstConfig",
         VueUiWaffle: "VueUiWaffleConfig",
         VueUiWheel: "VueUiWheelConfig",
         VueUiWordCloud: "VueUiWordCloudConfig",

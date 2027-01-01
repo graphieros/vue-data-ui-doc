@@ -1,5 +1,10 @@
 import { createWordCloudDatasetFromPlainText } from "vue-data-ui/utils";
 
+// Charts edited as a tree of nodes with inheritable colors and summed values.
+export function isHierarchical(key) {
+    return key === "vue_ui_treemap" || key === "vue_ui_sunburst";
+}
+
 export function updateTreemapNode(node, key, value) {
     const next = { ...node, [key]: value };
     if (key === "children" && Array.isArray(value)) {
@@ -33,7 +38,7 @@ export function editorDataset(key, dataset) {
     if (key === "vue_ui_gauge" && Array.isArray(dataset)) {
         return { series: dataset, value: 6 };
     }
-    if (key === "vue_ui_treemap" && Array.isArray(dataset)) {
+    if (isHierarchical(key) && Array.isArray(dataset)) {
         const colors = ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd"];
         const withColors = (items, inheritedColor) =>
             items.map((item, index) => {
@@ -65,14 +70,17 @@ export function editorDataset(key, dataset) {
 // The original makers adapt their editor data to each chart's public API.
 export function chartDataset(key, dataset) {
     if (key === "vue_ui_gauge") return editorDataset(key, dataset);
-    if (key === "vue_ui_treemap" && Array.isArray(dataset)) {
+    if (isHierarchical(key) && Array.isArray(dataset)) {
         const resolve = (items, parentColor) =>
             items.map(({ __inheritColor, children, ...item }) => {
-                const color =
-                    parentColor && __inheritColor ? parentColor : item.color;
+                const inherits = parentColor && __inheritColor;
+                const color = inherits ? parentColor : item.color;
+                // Sunburst lightens inherited colors itself, unless a color is set.
+                const { color: _, ...uncolored } = item;
                 return {
-                    ...item,
-                    color,
+                    ...(inherits && key === "vue_ui_sunburst"
+                        ? uncolored
+                        : { ...item, color }),
                     ...(Array.isArray(children)
                         ? { children: resolve(children, color) }
                         : {}),

@@ -350,6 +350,13 @@ export function useFeatures() {
             legend: true,
             customPalette: true,
         },
+        VueUiSunburst: {
+            link: "vue-ui-sunburst",
+            icon: "chartSunburst",
+            tooltip: true,
+            legend: true,
+            customPalette: true,
+        },
         VueUiHorizontalBar: {
             link: "vue-ui-horizontal-bar",
             icon: "chartVerticalBar",

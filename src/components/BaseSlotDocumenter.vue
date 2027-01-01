@@ -501,6 +501,24 @@ const items = computed(() => {
             `,
         },
         {
+            names: ["center"],
+            description: translations.value.slots.sunburstCenter[store.lang],
+            snippet: `
+    <${props.componentName} :dataset="dataset" :config="config">
+        <template #center="{ svg, name, displayValue, isDrilled, drillUp, resetDrill }">
+            <text
+                :x="svg.cx"
+                :y="svg.cy"
+                text-anchor="middle"
+                style="pointer-events: none"
+            >
+                {{ name }}: {{ displayValue }}
+            </text>
+        </template>
+    </${props.componentName}>
+            `,
+        },
+        {
             names: ["area-gradient"],
             description: translations.value.slots.areaGradient[store.lang],
             snippet: `

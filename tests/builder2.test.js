@@ -134,6 +134,52 @@ test("Treemap builder defaults render nested data and export it", async () => {
     assert.ok(code.includes("Product A"));
 });
 
+test("Sunburst builder defaults render nested data and export inherited colors", async () => {
+    const { createSSRApp, h } = await import("vue");
+    const { renderToString } = await import("vue/server-renderer");
+    const { VueUiSunburst } = await import("vue-data-ui/vue-ui-sunburst");
+    const { createVueUiSunburstDefaults } =
+        await import("../src/stores/chunks/defaultDataSunburst.js");
+    const { convertArrayToObject } =
+        await import("../src/components/maker/lib.js");
+    const { dataset, model } = createVueUiSunburstDefaults();
+    for (const control of model.filter((entry) => entry.type === "number")) {
+        assert.ok(
+            control.def >= control.min && control.def <= control.max,
+            control.key,
+        );
+    }
+    const data = chartDataset("vue_ui_sunburst", dataset);
+    assert.equal(data[0].color, dataset[0].color);
+    assert.ok(!("color" in data[0].children[0]));
+    assert.ok(!("__inheritColor" in data[0].children[0]));
+    const custom = structuredClone(dataset);
+    Object.assign(custom[0].children[0], {
+        color: "#123456",
+        __inheritColor: false,
+    });
+    assert.equal(
+        chartDataset("vue_ui_sunburst", custom)[0].children[0].color,
+        "#123456",
+    );
+    const config = convertArrayToObject(model);
+    const html = await renderToString(
+        createSSRApp({
+            render: () =>
+                h(VueUiSunburst, {
+                    dataset: data,
+                    config: { ...config, userOptions: { show: false } },
+                }),
+        }),
+    );
+    assert.ok(html.includes("Products"));
+    assert.ok(!html.includes("NaN"));
+    const { code } = generateCode("VueUiSunburst", data, config, {
+        treeshaken: true,
+    });
+    assert.ok(code.includes("vue-data-ui/vue-ui-sunburst"));
+});
+
 test("Dumbbell maker defaults render and export with bounded numeric controls", async () => {
     const { createSSRApp, h } = await import("vue");
     const { renderToString } = await import("vue/server-renderer");

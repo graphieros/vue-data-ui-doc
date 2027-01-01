@@ -35,7 +35,7 @@ const pages = fs
     .filter((page) => page.source.includes('ref="configCode"'));
 
 test("every configuration editor delegates its fields to a component", () => {
-    assert.equal(pages.length, 66);
+    assert.equal(pages.length, 67);
     for (const { file, source } of pages) {
         const { descriptor, errors } = parse(source);
         assert.deepEqual(errors, [], file);

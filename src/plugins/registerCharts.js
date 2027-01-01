@@ -48,6 +48,7 @@ const chartLoaders = {
     VueUiQuickChart: () => import("vue-data-ui/vue-ui-quick-chart"),
     VueUiStripPlot: () => import("vue-data-ui/vue-ui-strip-plot"),
     VueUiTreemap: () => import("vue-data-ui/vue-ui-treemap"),
+    VueUiSunburst: () => import("vue-data-ui/vue-ui-sunburst"),
     VueUiWordCloud: () => import("vue-data-ui/vue-ui-word-cloud"),
     VueUiXyCanvas: () => import("vue-data-ui/vue-ui-xy-canvas"),
     VueUiCarouselTable: () => import("vue-data-ui/vue-ui-carousel-table"),

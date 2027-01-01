@@ -108,7 +108,7 @@ const dataset = computed(() =>
             ],
         },
         {
-            name: "WiNTER",
+            name: "WINTER",
             color: "#E1E5E8",
             children: [
                 {
@@ -278,7 +278,7 @@ const code = ref(`&lt;script setup&gt;
             ]
         },
         {
-            name: 'WiNTER',
+            name: 'WINTER',
             color: '#E1E5E8',
             children: [
                 {
@@ -330,9 +330,10 @@ const code = ref(`&lt;script setup&gt;
 &lt;template&gt;
     <div class="treemap-pics">
         <VueUiTreemap :dataset="dataset" :config="config">
-            <template #rect="{ rect }">
+            <template #rect="{ rect, textColor }">
                 <div style="height:100%; width: 100%">
                     <img
+                        v-if="rect.url"
                         :src="rect.url"
                         :style="{
                             width: '100%',
@@ -342,6 +343,16 @@ const code = ref(`&lt;script setup&gt;
                             opacity: rect.isSelected ? 1 : 0.6
                         }"
                     />
+                    <div
+                        v-else
+                        :style="{
+                            padding: '8px 12px',
+                            fontSize: '18px',
+                            color: textColor,
+                        }"
+                    >
+                        {{ rect.name }}
+                    </div>
                 </div>
             </template>
         </VueUiTreemap>
@@ -369,9 +380,10 @@ const code = ref(`&lt;script setup&gt;
     </UseCaseTitle>
     <div dir="ltr" class="treemap-pics">
         <VueUiTreemap :dataset="dataset" :config="config">
-            <template #rect="{ rect }">
+            <template #rect="{ rect, textColor }">
                 <div style="height: 100%; width: 100%">
                     <img
+                        v-if="rect.url"
                         :src="rect.url"
                         :style="{
                             width: '100%',
@@ -381,6 +393,16 @@ const code = ref(`&lt;script setup&gt;
                             opacity: rect.isSelected ? 1 : 0.6,
                         }"
                     />
+                    <div
+                        v-else
+                        :style="{
+                            padding: '8px 12px',
+                            fontSize: '18px',
+                            color: textColor,
+                        }"
+                    >
+                        {{ rect.name }}
+                    </div>
                 </div>
             </template>
         </VueUiTreemap>

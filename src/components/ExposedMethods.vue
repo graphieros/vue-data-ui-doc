@@ -136,6 +136,10 @@ const methodMap = computed(() => {
             name: "resetZoom",
             description: translations.value.docs.emits.resetZoom[store.lang],
         },
+        resetDrill: {
+            name: "resetDrill",
+            description: translations.value.docs.emits.resetDrill[store.lang],
+        },
         zoomIn: {
             name: "zoomIn",
             description: translations.value.docs.emits.zoomIn[store.lang],

@@ -343,6 +343,13 @@ export const catalog = [
         thumb: "thumb_treemap_light.png",
     },
     {
+        key: "vue_ui_sunburst",
+        name: "VueUiSunburst",
+        descriptionKey: "sunburst",
+        icon: "chartSunburst",
+        thumb: "thumb_sunburst_light.png",
+    },
+    {
         key: "vue_ui_dumbbell",
         name: "VueUiDumbbell",
         descriptionKey: "dumbbell",

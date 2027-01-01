@@ -43,6 +43,7 @@ export const docLoaders = {
     DocVueUiGalaxy: () => import("./DocVueUiGalaxy.vue"),
     DocVueUiKpi: () => import("./DocVueUiKpi.vue"),
     DocVueUiTreemap: () => import("./DocVueUiTreemap.vue"),
+    DocVueUiSunburst: () => import("./DocVueUiSunburst.vue"),
     DocVueUiTableHeatmap: () => import("./DocVueUiTableHeatmap.vue"),
     DocVueUiAccordion: () => import("./DocVueUiAccordion.vue"),
     DocVueUiQuickChart: () => import("./DocVueUiQuickChart.vue"),

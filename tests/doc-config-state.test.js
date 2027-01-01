@@ -169,7 +169,7 @@ test("component docs expose one writable computed config without legacy aliases"
             file,
         );
     }
-    assert.equal(count, 69);
+    assert.equal(count, 70);
 });
 
 test("Skeleton follows its selected type in either theme", async () => {

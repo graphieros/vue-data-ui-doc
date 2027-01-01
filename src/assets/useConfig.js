@@ -6,6 +6,7 @@ export const CONFIG_COMPONENTS = Object.freeze([
     "vue_ui_xy",
     "vue_ui_donut",
     "vue_ui_treemap",
+    "vue_ui_sunburst",
     "vue_ui_waffle",
     "vue_ui_radar",
     "vue_ui_quadrant",

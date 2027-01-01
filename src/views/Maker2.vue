@@ -10,7 +10,11 @@ import { datasetOptions } from "../components/builder2/datasetOptions";
 import { catalog } from "../components/builder2/catalog";
 import { builderDefaults } from "../components/builder2/defaults";
 import CodePanel from "../components/builder2/CodePanel.vue";
-import { chartDataset, editorDataset } from "../components/builder2/dataset";
+import {
+    chartDataset,
+    editorDataset,
+    isHierarchical,
+} from "../components/builder2/dataset";
 import {
     modelFromConfig,
     restoreConfigModel,
@@ -600,7 +604,7 @@ const thumbs = import.meta.glob("../assets/thumb_*", {
                                 :key="`${selected}-${revision}`"
                                 v-else
                                 v-model="dataset"
-                                :treemap="current.key === 'vue_ui_treemap'"
+                                :treemap="isHierarchical(current.key)"
                                 :dumbbell="current.key === 'vue_ui_dumbbell'"
                                 :field-options="datasetFieldOptions"
                                 :template="defaults[current.key].dataset"

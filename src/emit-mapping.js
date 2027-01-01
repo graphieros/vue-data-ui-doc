@@ -124,6 +124,11 @@ const mapping = {
         selectDatapoint: "VueUiTreemapEmitSelectDatapoint",
         copyAlt: "VueUiTreemapEmitCopyAlt",
     },
+    VueUiSunburst: {
+        selectLegend: "VueUiSunburstEmitSelectLegend",
+        selectDatapoint: "VueUiSunburstEmitSelectDatapoint",
+        copyAlt: "VueUiSunburstEmitCopyAlt",
+    },
     VueUiRings: {
         selectLegend: "VueUiRingsEmitSelectLegend",
         copyAlt: "VueUiRingsEmitCopyAlt",
@@ -253,9 +258,11 @@ export function getEmitType({ componentName, emitName }) {
     return mapping?.[componentName]?.[emitName] ?? "";
 }
 
-const allTypes = Object.freeze(Object.values(mapping)
-    .flatMap(componentMapping => Object.values(componentMapping))
-    .filter(Boolean));
+const allTypes = Object.freeze(
+    Object.values(mapping)
+        .flatMap((componentMapping) => Object.values(componentMapping))
+        .filter(Boolean),
+);
 
 export function getAllTypes() {
     return allTypes;

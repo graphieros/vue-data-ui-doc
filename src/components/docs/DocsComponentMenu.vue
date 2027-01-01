@@ -159,6 +159,11 @@ const dataset = ref([
                         icon: "chartTreemap",
                     },
                     {
+                        route: "/docs#vue-ui-sunburst",
+                        name: "Sunburst",
+                        icon: "chartSunburst",
+                    },
+                    {
                         route: "/docs#vue-ui-rings",
                         name: "Rings",
                         icon: "chartRings",

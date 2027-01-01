@@ -2008,6 +2008,7 @@ function convertComponent(c) {
         vue_ui_waffle: "VueUiWaffle",
         vue_ui_heatmap: "VueUiHeatmap",
         vue_ui_treemap: "VueUiTreemap",
+        vue_ui_sunburst: "VueUiSunburst",
         vue_ui_rings: "VueUiRings",
         vue_ui_galaxy: "VueUiGalaxy",
         vue_ui_donut_evolution: "VueUiDonutEvolution",

@@ -133,6 +133,7 @@ const iconMap = ref({
     VueUiWaffle: "chartWaffle",
     VueUiHeatmap: "chartHeatmap",
     VueUiTreemap: "chartTreemap",
+    VueUiSunburst: "chartSunburst",
     VueUiRings: "chartRings",
     VueUiGalaxy: "chartGalaxy",
     VueUiChestnut: "chartChestnut",

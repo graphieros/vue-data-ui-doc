@@ -100,6 +100,22 @@ export function useMenuItems() {
             hasLegend: true,
         },
         {
+            name: "Sunburst",
+            icon: "chartSunburst",
+            tooltip: translations.value.docs.tooltips.sunburst[store.lang],
+            link: "/docs#vue-ui-sunburst",
+            type: "donuts",
+            thumb: new URL("../assets/thumb_sunburst.png", import.meta.url)
+                .href,
+            thumbLight: new URL(
+                "../assets/thumb_sunburst_light.png",
+                import.meta.url,
+            ).href,
+            hasSlot: true,
+            hasTableCss: true,
+            hasLegend: true,
+        },
+        {
             name: "Galaxy",
             icon: "chartGalaxy",
             tooltip: translations.value.docs.tooltips.galaxy[store.lang],

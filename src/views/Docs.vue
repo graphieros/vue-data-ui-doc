@@ -79,6 +79,7 @@ const {
     DocVueUiGalaxy,
     DocVueUiKpi,
     DocVueUiTreemap,
+    DocVueUiSunburst,
     DocVueUiTableHeatmap,
     DocVueUiAccordion,
     DocVueUiQuickChart,
@@ -496,6 +497,8 @@ const selectedConfig = computed(() => {
             <DocVueUiKpi v-if="docPath === '/docs#vue-ui-kpi'" />
 
             <DocVueUiTreemap v-if="docPath === '/docs#vue-ui-treemap'" />
+
+            <DocVueUiSunburst v-if="docPath === '/docs#vue-ui-sunburst'" />
 
             <DocVueUiTableHeatmap
                 v-if="docPath === '/docs#vue-ui-table-heatmap'"

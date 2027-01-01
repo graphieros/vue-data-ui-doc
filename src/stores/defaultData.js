@@ -1,5 +1,6 @@
 import { createVueUiBumpDefaults } from "./chunks/defaultDataBump.js";
 import { createVueUiTreemapDefaults } from "./chunks/defaultDataTreemap.js";
+import { createVueUiSunburstDefaults } from "./chunks/defaultDataSunburst.js";
 import { createVueUiDumbbellDefaults } from "./chunks/defaultDataDumbbell.js";
 import { createVueUiDagDefaults } from "./chunks/defaultDataDag.js";
 import { createVueUiChordDefaults } from "./chunks/defaultDataChord.js";
@@ -54,6 +55,7 @@ export const useDefaultDataStore = defineStore("defaultData", {
     state: () => {
         return {
             vue_ui_treemap: createVueUiTreemapDefaults(),
+            vue_ui_sunburst: createVueUiSunburstDefaults(),
             vue_ui_dumbbell: createVueUiDumbbellDefaults(),
             vue_ui_hill: defaultDataHill,
             vue_ui_bump: createVueUiBumpDefaults(),
